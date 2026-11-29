@@ -3,20 +3,20 @@
     <clipPath id="actClip"><rect width="1000" height="264" rx="14"/></clipPath>
     <clipPath id="langBarClip"><rect x="542" y="166" width="416" height="12" rx="6"/></clipPath>
     <linearGradient id="scanSig" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FF922E" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFE36A" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#FF922E" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <style>
-    .hdr { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; font-weight: 700; fill: #B5ADA0; letter-spacing: 1.3px; }
-    .ts { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; fill: #B5ADA0; }
-    .k-lbl { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; fill: #B5ADA0; letter-spacing: 1px; }
-    .k-val { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 24px; font-weight: 800; fill: #FFF8E8; }
-    .sub-hdr { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 13px; font-weight: 700; fill: #FFF8E8; }
-    .note { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; fill: #B5ADA0; }
-    .axis { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9.5px; fill: #B5ADA0; }
-    .leg { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; fill: #FFF8E8; }
+    .hdr { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; font-weight: 700; fill: #94A3B8; letter-spacing: 1.3px; }
+    .ts { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; fill: #94A3B8; }
+    .k-lbl { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; fill: #94A3B8; letter-spacing: 1px; }
+    .k-val { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 24px; font-weight: 800; fill: #F8FAFC; }
+    .sub-hdr { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 13px; font-weight: 700; fill: #F8FAFC; }
+    .note { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; fill: #94A3B8; }
+    .axis { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9.5px; fill: #94A3B8; }
+    .leg { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; fill: #F8FAFC; }
     .scanner { animation: scanX 7.5s ease-in-out infinite; }
     @keyframes scanX {
       0%, 100% { transform: translateX(0px); }
@@ -26,56 +26,56 @@
   </style>
 
   <g clip-path="url(#actClip)">
-    <rect width="1000" height="264" fill="#141311"/>
+    <rect width="1000" height="264" fill="#0B1018"/>
     <text x="28" y="30" class="hdr">ENGINEERING ACTIVITY SIGNAL  //  VERIFIED PUBLIC GITHUB METRICS</text>
-    <text x="972" y="30" text-anchor="end" class="ts">Updated: 2026-11-29 21:46 UTC</text>
+    <text x="972" y="30" text-anchor="end" class="ts">Updated: 2026-11-29 21:55 UTC</text>
 
     <!-- KPI Row -->
-    <rect x="28" y="48" width="224" height="62" rx="10" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <rect x="28" y="48" width="224" height="62" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
     <text x="44" y="70" class="k-lbl">PUBLIC REPOS</text>
     <text x="44" y="97" class="k-val">70</text>
-    <rect x="268" y="48" width="224" height="62" rx="10" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <rect x="268" y="48" width="224" height="62" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
     <text x="284" y="70" class="k-lbl">ORIGINAL REPOS</text>
     <text x="284" y="97" class="k-val">64</text>
-    <rect x="508" y="48" width="224" height="62" rx="10" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <rect x="508" y="48" width="224" height="62" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
     <text x="524" y="70" class="k-lbl">TOTAL STARS</text>
     <text x="524" y="97" class="k-val">99</text>
-    <rect x="748" y="48" width="224" height="62" rx="10" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <rect x="748" y="48" width="224" height="62" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
     <text x="764" y="70" class="k-lbl">FOLLOWERS</text>
     <text x="764" y="97" class="k-val">9</text>
 
     <!-- Left Panel: Engineering Activity Signal -->
-    <rect x="28" y="124" width="486" height="118" rx="12" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <rect x="28" y="124" width="486" height="118" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
     <text x="44" y="144" class="sub-hdr">Repository Push Signal (Last 12 Months)</text>
-    <rect x="44" y="196" width="18" height="6" rx="3" fill="#FF922E" fill-opacity="0.9"/>
+    <rect x="44" y="196" width="18" height="6" rx="3" fill="#818CF8" fill-opacity="0.9"/>
     <text x="53" y="218" text-anchor="middle" class="axis">12</text>
-    <rect x="82" y="190" width="18" height="12" rx="3" fill="#FF922E" fill-opacity="0.9"/>
+    <rect x="82" y="190" width="18" height="12" rx="3" fill="#818CF8" fill-opacity="0.9"/>
     <text x="91" y="218" text-anchor="middle" class="axis">01</text>
-    <rect x="120" y="160" width="18" height="42" rx="3" fill="#FF922E" fill-opacity="0.9"/>
+    <rect x="120" y="160" width="18" height="42" rx="3" fill="#818CF8" fill-opacity="0.9"/>
     <text x="129" y="218" text-anchor="middle" class="axis">02</text>
-    <rect x="158" y="160" width="18" height="42" rx="3" fill="#FF922E" fill-opacity="0.9"/>
+    <rect x="158" y="160" width="18" height="42" rx="3" fill="#818CF8" fill-opacity="0.9"/>
     <text x="167" y="218" text-anchor="middle" class="axis">03</text>
-    <rect x="196" y="184" width="18" height="18" rx="3" fill="#FF922E" fill-opacity="0.9"/>
+    <rect x="196" y="184" width="18" height="18" rx="3" fill="#818CF8" fill-opacity="0.9"/>
     <text x="205" y="218" text-anchor="middle" class="axis">04</text>
-    <rect x="234" y="199" width="18" height="3" rx="3" fill="#39342C" fill-opacity="0.55"/>
+    <rect x="234" y="199" width="18" height="3" rx="3" fill="#1E293B" fill-opacity="0.55"/>
     <text x="243" y="218" text-anchor="middle" class="axis">05</text>
-    <rect x="272" y="196" width="18" height="6" rx="3" fill="#FF922E" fill-opacity="0.9"/>
+    <rect x="272" y="196" width="18" height="6" rx="3" fill="#818CF8" fill-opacity="0.9"/>
     <text x="281" y="218" text-anchor="middle" class="axis">06</text>
-    <rect x="310" y="160" width="18" height="42" rx="3" fill="#FF922E" fill-opacity="0.9"/>
+    <rect x="310" y="160" width="18" height="42" rx="3" fill="#818CF8" fill-opacity="0.9"/>
     <text x="319" y="218" text-anchor="middle" class="axis">07</text>
-    <rect x="348" y="196" width="18" height="6" rx="3" fill="#FF922E" fill-opacity="0.9"/>
+    <rect x="348" y="196" width="18" height="6" rx="3" fill="#818CF8" fill-opacity="0.9"/>
     <text x="357" y="218" text-anchor="middle" class="axis">08</text>
-    <rect x="386" y="184" width="18" height="18" rx="3" fill="#FF922E" fill-opacity="0.9"/>
+    <rect x="386" y="184" width="18" height="18" rx="3" fill="#818CF8" fill-opacity="0.9"/>
     <text x="395" y="218" text-anchor="middle" class="axis">09</text>
-    <rect x="424" y="196" width="18" height="6" rx="3" fill="#FF922E" fill-opacity="0.9"/>
+    <rect x="424" y="196" width="18" height="6" rx="3" fill="#818CF8" fill-opacity="0.9"/>
     <text x="433" y="218" text-anchor="middle" class="axis">10</text>
-    <rect x="462" y="148" width="18" height="54" rx="3" fill="#FF922E" fill-opacity="0.9"/>
+    <rect x="462" y="148" width="18" height="54" rx="3" fill="#818CF8" fill-opacity="0.9"/>
     <text x="471" y="218" text-anchor="middle" class="axis">11</text>
-    <polyline points="53,196 91,190 129,160 167,160 205,184 243,199 281,196 319,160 357,196 395,184 433,196 471,148" fill="none" stroke="#FFE36A" stroke-width="1.5" stroke-opacity="0.75"/>
+    <polyline points="53,196 91,190 129,160 167,160 205,184 243,199 281,196 319,160 357,196 395,184 433,196 471,148" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.75"/>
     <rect x="44" y="146" width="38" height="60" fill="url(#scanSig)" fill-opacity="0.22" class="scanner"/>
 
     <!-- Right Panel: Source Code Identity -->
-    <rect x="526" y="124" width="446" height="118" rx="12" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <rect x="526" y="124" width="446" height="118" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
     <text x="542" y="144" class="sub-hdr">Source Code Identity (Public Repo Distribution)</text>
     <g clip-path="url(#langBarClip)">
     <rect x="542.0" y="166" width="223.0" height="12" fill="#E34F26"/>
@@ -99,6 +99,6 @@
     <text x="841" y="224" class="leg">PHP 4%</text>
     <text x="542" y="234" class="note">Share of public non-fork repositories by primary language (not a proficiency score).</text>
 
-    <rect x="1" y="1" width="998" height="262" rx="13" fill="none" stroke="#60472D" stroke-width="1.2"/>
+    <rect x="1" y="1" width="998" height="262" rx="13" fill="none" stroke="#334155" stroke-width="1.2"/>
   </g>
 </svg>

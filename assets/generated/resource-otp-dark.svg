@@ -3,37 +3,37 @@
     <clipPath id="otpClip"><rect width="1000" height="154" rx="14"/></clipPath>
   </defs>
   <style>
-    .badge { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; fill: #FFB566; letter-spacing: 1px; }
-    .title { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 18px; font-weight: 700; fill: #FFF8E8; }
-    .desc { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12.5px; fill: #B5ADA0; }
-    .nt { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 13px; font-weight: 700; fill: #FFF8E8; }
-    .ns { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; fill: #B5ADA0; }
+    .badge { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; fill: #38BDF8; letter-spacing: 1px; }
+    .title { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 18px; font-weight: 700; fill: #F8FAFC; }
+    .desc { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12.5px; fill: #94A3B8; }
+    .nt { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 13px; font-weight: 700; fill: #F8FAFC; }
+    .ns { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; fill: #94A3B8; }
   </style>
   <g clip-path="url(#otpClip)">
-    <rect width="1000" height="154" fill="#262421"/>
+    <rect width="1000" height="154" fill="#161B22"/>
     <text x="36" y="30" class="badge">FEATURED OPEN-SOURCE RESOURCE  ·  KOTLIN  ·  DEV &amp; TESTING (CARRIER LIMITS APPLY)</text>
     <text x="36" y="54" class="title">Free OTP Gateway</text>
     <text x="216" y="54" class="desc">— Self-hosted Android SMS &amp; OTP API gateway for local development and testing.</text>
 
-    <rect x="36" y="72" width="196" height="58" rx="10" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <rect x="36" y="72" width="196" height="58" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
     <text x="52" y="97" class="nt">Dev App</text>
     <text x="52" y="116" class="ns">POST /send-otp</text>
-    <line x1="232" y1="101" x2="280" y2="101" stroke="#FF922E" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
-    <circle r="3.2" fill="#FFE36A"><animateMotion dur="2.2s" begin="0.00s" repeatCount="indefinite" path="M 232 101 L 280 101"/></circle>
-    <rect x="280" y="72" width="196" height="58" rx="10" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <line x1="232" y1="101" x2="280" y2="101" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <circle r="3.2" fill="#38BDF8"><animateMotion dur="2.2s" begin="0.00s" repeatCount="indefinite" path="M 232 101 L 280 101"/></circle>
+    <rect x="280" y="72" width="196" height="58" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
     <text x="296" y="97" class="nt">HTTP API</text>
     <text x="296" y="116" class="ns">Local Auth Key</text>
-    <line x1="476" y1="101" x2="524" y2="101" stroke="#FF922E" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
-    <circle r="3.2" fill="#FFE36A"><animateMotion dur="2.2s" begin="0.55s" repeatCount="indefinite" path="M 476 101 L 524 101"/></circle>
-    <rect x="524" y="72" width="196" height="58" rx="10" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <line x1="476" y1="101" x2="524" y2="101" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <circle r="3.2" fill="#38BDF8"><animateMotion dur="2.2s" begin="0.55s" repeatCount="indefinite" path="M 476 101 L 524 101"/></circle>
+    <rect x="524" y="72" width="196" height="58" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
     <text x="540" y="97" class="nt">Android Gateway</text>
     <text x="540" y="116" class="ns">Kotlin Service</text>
-    <line x1="720" y1="101" x2="768" y2="101" stroke="#FF922E" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
-    <circle r="3.2" fill="#FFE36A"><animateMotion dur="2.2s" begin="1.10s" repeatCount="indefinite" path="M 720 101 L 768 101"/></circle>
-    <rect x="768" y="72" width="196" height="58" rx="10" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <line x1="720" y1="101" x2="768" y2="101" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <circle r="3.2" fill="#38BDF8"><animateMotion dur="2.2s" begin="1.10s" repeatCount="indefinite" path="M 720 101 L 768 101"/></circle>
+    <rect x="768" y="72" width="196" height="58" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
     <text x="784" y="97" class="nt">SMS Delivery</text>
     <text x="784" y="116" class="ns">Dev &amp; Testing</text>
 
-    <rect x="1" y="1" width="998" height="152" rx="13" fill="none" stroke="#60472D" stroke-width="1.3"/>
+    <rect x="1" y="1" width="998" height="152" rx="13" fill="none" stroke="#334155" stroke-width="1.3"/>
   </g>
 </svg>

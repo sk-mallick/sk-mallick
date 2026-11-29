@@ -1,205 +1,181 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-label="Code Master SK — Subham Kumar Mallick, Software Developer | AI &amp; Automation">
   <defs>
-    <!-- Original Website SK Logo Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
     <linearGradient id="skLogoBg" x1="12" y1="8" x2="88" y2="92" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#272420"/>
-      <stop offset="100%" stop-color="#141311"/>
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1018"/>
     </linearGradient>
     <linearGradient id="skAccent" x1="56" y1="26" x2="82" y2="74" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFE36A"/>
-      <stop offset="100%" stop-color="#FF922E"/>
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#059669"/>
     </linearGradient>
-    <radialGradient id="skLogoGlow" cx="84" cy="16" r="56" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FF922E" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#FF922E" stop-opacity="0"/>
+    <radialGradient id="heroGlow1" cx="18%" cy="18%" r="52%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
     </radialGradient>
-
-    <!-- Warm Ambient Background Lighting -->
-    <radialGradient id="heroWarmGlow" cx="18%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#FF922E" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#FF922E" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="portraitGlow" cx="82%" cy="52%" r="40%">
-      <stop offset="0%" stop-color="#FFE36A" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#FFE36A" stop-opacity="0"/>
+    <radialGradient id="heroGlow2" cx="80%" cy="55%" r="44%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFE36A"/>
-      <stop offset="55%" stop-color="#FF922E"/>
-      <stop offset="100%" stop-color="#FF922E" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FF922E" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FF922E" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#FF922E" stop-opacity="0"/>
-    </linearGradient>
-
-    <pattern id="fineGrid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#EAE2D2" stroke-width="0.7"/>
+    <pattern id="fineGrid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#CBD5E1" stroke-width="0.75"/>
     </pattern>
-
-    <clipPath id="heroClip">
-      <rect x="0" y="0" width="1000" height="420" rx="18"/>
-    </clipPath>
-    <clipPath id="brandTypeClip">
-      <rect x="48" y="132" height="72" class="brand-clip-rect"/>
-    </clipPath>
-    <clipPath id="portraitClip">
-      <rect x="646" y="36" width="322" height="348" rx="14"/>
-    </clipPath>
+    <clipPath id="heroClip"><rect width="1000" height="420" rx="18"/></clipPath>
+    <clipPath id="brandTypeClip"><rect x="44" y="130" height="72" class="brand-clip-rect"/></clipPath>
   </defs>
 
   <style>
-    .brand-title {
-      font-family: 'Poppins', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 50px;
-      font-weight: 800;
-      fill: #191919;
-      letter-spacing: -0.6px;
-    }
-    .brand-tagline {
-      font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 16.5px;
-      font-weight: 600;
-      fill: #A94700;
-      letter-spacing: 3.2px;
-    }
-    .person-name {
-      font-family: 'Poppins', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 33px;
-      font-weight: 700;
-      fill: #191919;
-      letter-spacing: -0.3px;
-    }
-    .person-role {
-      font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 19px;
-      font-weight: 500;
-      fill: #6E685C;
-      letter-spacing: 0.2px;
-    }
-    .meta-text {
-      font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
-      font-size: 11.5px;
-      font-weight: 500;
-      fill: #6E685C;
-      letter-spacing: 0.4px;
-    }
-    .ascii-row {
-      font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;
-      font-size: 8.5px;
-      white-space: pre;
-    }
+    .brand-title { font-family: 'Poppins', 'Inter', 'Segoe UI', -apple-system, sans-serif; font-size: 48px; font-weight: 800; fill: #0F172A; letter-spacing: -0.6px; }
+    .brand-tagline { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 16px; font-weight: 600; fill: #0369A1; letter-spacing: 3px; }
+    .person-name { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 32px; font-weight: 700; fill: #0F172A; letter-spacing: -0.3px; }
+    .person-role { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 18.5px; font-weight: 500; fill: #475569; }
+    .meta-text { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: #475569; }
+    .code-txt { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; fill: #E2E8F0; }
+    .code-key { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; fill: #38BDF8; font-weight: 600; }
+    .code-ok { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; fill: #34D399; font-weight: 600; }
+    .app-hdr { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 9.5px; font-weight: 700; fill: #F8FAFC; }
+    .app-sub { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 8.5px; fill: #94A3B8; }
 
-    .logo-stage { transform: translate(52px, 54px) scale(0.62); opacity: 1; }
+    .logo-stage { transform: translate(48px, 52px) scale(0.62); opacity: 1; }
     .sk-p1, .sk-p2, .sk-p3 { stroke-dashoffset: 0; }
     .identity-group { transform: translate(0px, 0px); }
     .brand-clip-rect { width: 470px; }
-    .type-cursor, .scan-line { opacity: 0; }
-    .line-2, .line-3, .line-4, .meta-pill, .portrait-panel, .ascii-row { opacity: 1; }
+    .type-cursor { opacity: 0; }
+    .line-2, .line-3, .line-4, .meta-pill, .devices-stage,
+    .code-l1, .code-l2, .code-l3, .code-l4, .code-l5 { opacity: 1; }
     .accent-rule { opacity: 1; transform: scaleX(1); }
 
   </style>
 
   <g clip-path="url(#heroClip)">
-    <!-- Base Warm Surface -->
-    <rect width="1000" height="420" fill="#FFFDF7"/>
+    <rect width="1000" height="420" fill="url(#bgGrad)"/>
     <rect width="1000" height="420" fill="url(#fineGrid)" opacity="0.55"/>
-    <rect width="1000" height="420" fill="url(#heroWarmGlow)"/>
-    <rect width="1000" height="420" fill="url(#portraitGlow)"/>
-
-    <!-- Subtle Geometric Corner Accents -->
-    <path d="M 18 34 L 18 18 L 34 18" fill="none" stroke="#E8C98F" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M 982 34 L 982 18 L 966 18" fill="none" stroke="#E8C98F" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M 18 386 L 18 402 L 34 402" fill="none" stroke="#E8C98F" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M 982 386 L 982 402 L 966 402" fill="none" stroke="#E8C98F" stroke-width="1.5" stroke-linecap="round"/>
+    <rect width="1000" height="420" fill="url(#heroGlow1)"/>
+    <rect width="1000" height="420" fill="url(#heroGlow2)"/>
 
     <!-- Original SK Monogram Container (Scenes 1 -> 2 -> 3 -> 6) -->
     <g class="logo-stage">
       <rect x="3" y="3" width="94" height="94" rx="24" fill="url(#skLogoBg)"/>
-      <rect x="3" y="3" width="94" height="94" rx="24" fill="url(#skLogoGlow)"/>
-      <rect x="3.75" y="3.75" width="92.5" height="92.5" rx="23.25" fill="none" stroke="url(#skAccent)" stroke-opacity="0.45" stroke-width="1.5"/>
-      <path class="sk-p1" pathLength="100" d="M44 35.5C44 31 39.5 28 33 28C26 28 21.5 31.5 21.5 37C21.5 43 26.5 45.5 33.5 47.5C40.5 49.5 45 52.5 45 59C45 66 39.5 70 32 70C25.5 70 21 66.8 20.5 62" fill="none" stroke="#FFF1B8" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <path class="sk-p2" pathLength="100" d="M57 28V70" fill="none" stroke="#FFF1B8" stroke-width="8.5" stroke-linecap="round"/>
+      <rect x="3.75" y="3.75" width="92.5" height="92.5" rx="23.25" fill="none" stroke="url(#skAccent)" stroke-opacity="0.7" stroke-width="1.8"/>
+      <path class="sk-p1" pathLength="100" d="M44 35.5C44 31 39.5 28 33 28C26 28 21.5 31.5 21.5 37C21.5 43 26.5 45.5 33.5 47.5C40.5 49.5 45 52.5 45 59C45 66 39.5 70 32 70C25.5 70 21 66.8 20.5 62" fill="none" stroke="#F8FAFC" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="sk-p2" pathLength="100" d="M57 28V70" fill="none" stroke="#F8FAFC" stroke-width="8.5" stroke-linecap="round"/>
       <path class="sk-p3" pathLength="100" d="M78.5 29.5L59.5 49L79 70" fill="none" stroke="url(#skAccent)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
 
-    <!-- Four-Line Brand & Personal Identity Group (Scenes 4 -> 5 -> 6) -->
+    <!-- Left-Side Four-Line Identity -->
     <g class="identity-group">
-      <!-- Line 1: Brand Name (Clip-path typing reveal) -->
       <g clip-path="url(#brandTypeClip)">
-        <text x="52" y="184" class="brand-title">Code Master SK</text>
+        <text x="48" y="182" class="brand-title">Code Master SK</text>
       </g>
-      <rect x="54" y="143" width="4" height="46" rx="2" fill="#FF922E" class="type-cursor"/>
+      <rect x="50" y="142" width="4" height="44" rx="2" fill="#0284C7" class="type-cursor"/>
 
-      <!-- Line 2: Tagline -->
-      <text x="54" y="218" class="brand-tagline line-2">DESIGN. ENGINEER. BUILD.</text>
+      <text x="50" y="216" class="brand-tagline line-2">DESIGN. ENGINEER. BUILD.</text>
 
-      <!-- Warm Accent Rule -->
-      <rect x="52" y="232" width="320" height="2.5" rx="1.25" fill="url(#ruleGrad)" class="accent-rule"/>
-      <rect x="52" y="232" width="76" height="2.5" rx="1.25" fill="#FFE36A" class="ambient-beam"/>
+      <rect x="48" y="230" width="320" height="2.5" rx="1.25" fill="url(#ruleGrad)" class="accent-rule"/>
+      <rect x="48" y="230" width="74" height="2.5" rx="1.25" fill="#059669" class="ambient-beam"/>
 
-      <!-- Line 3: Personal Name -->
-      <text x="52" y="282" class="person-name line-3">Subham Kumar Mallick</text>
+      <text x="48" y="280" class="person-name line-3">Subham Kumar Mallick</text>
+      <text x="48" y="314" class="person-role line-4">Software Developer | AI &amp; Automation</text>
 
-      <!-- Line 4: Professional Role -->
-      <text x="52" y="316" class="person-role line-4">Software Developer | AI &amp; Automation</text>
-
-      <!-- Compact Verified Context Pill -->
       <g class="meta-pill">
-        <rect x="52" y="344" width="372" height="32" rx="16" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1"/>
-        <circle cx="70" cy="360" r="4" fill="#FF922E" class="status-dot"/>
-        <text x="84" y="364" class="meta-text">@codemaster_sk  ·  Bhubaneswar, India</text>
+        <rect x="48" y="344" width="366" height="32" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+        <circle cx="66" cy="360" r="4.2" fill="#059669" class="status-dot"/>
+        <text x="80" y="364" class="meta-text">@codemaster_sk  ·  Bhubaneswar, India</text>
       </g>
     </g>
 
-    <!-- Right-Side Animated ASCII Portrait Panel (Scene 7 -> Scene 8) -->
-    <g class="portrait-panel">
-      <rect x="646" y="36" width="322" height="348" rx="14" fill="#FFF8E4" stroke="#E8C98F" stroke-width="1.2"/>
-      <g clip-path="url(#portraitClip)">
-      <text x="657" y="56.0" class="ascii-row" fill="#2B241C">..........................................................</text>
-      <text x="657" y="65.2" class="ascii-row" fill="#2B241C">.......................::::::::::::::.....................</text>
-      <text x="657" y="74.4" class="ascii-row" fill="#2B241C">..................::::::::::::::::::::::::................</text>
-      <text x="657" y="83.6" class="ascii-row" fill="#2B241C">...............:::::::::::::::::::::::::::::..............</text>
-      <text x="657" y="92.8" class="ascii-row" fill="#2B241C">............::::::::::::::.::....::::::::::::.............</text>
-      <text x="657" y="102.0" class="ascii-row" fill="#2B241C">...........::::..:::.::--=*#**+=--::.::::::::::...........</text>
-      <text x="657" y="111.2" class="ascii-row" fill="#2B241C">............:...::.:=*%@@@@@@@@@@@@#+-:::::::::::.........</text>
-      <text x="657" y="120.4" class="ascii-row" fill="#2B241C">..........:....:::=*@@@@@@@@@@@@@@@@@@*-.:::::::::........</text>
-      <text x="657" y="129.6" class="ascii-row" fill="#2B241C">........::.....::#@@@@@@@@@@@@@@@@@@@@@@+::..:::::::......</text>
-      <text x="657" y="138.8" class="ascii-row" fill="#2B241C">..............:-%@@@@@@@@@@@@@@@@@@@@@@@@+::::::::::......</text>
-      <text x="657" y="148.0" class="ascii-row" fill="#2B241C">..............-%@@@@@@@@@@@@@@@@@@@@@@@@@@=.:.:::::::.....</text>
-      <text x="657" y="157.2" class="ascii-row" fill="#2B241C">..............:*@@@@@@@%****=+%#@@@@@@@@@@=.:...:::::.....</text>
-      <text x="657" y="166.4" class="ascii-row eye-open" fill="#B85300">...............:=#@@@%*=-:::.:--=#@@@@@@@#::......::::....</text>
-      <text x="657" y="175.6" class="ascii-row eye-open" fill="#B85300">...............:.=@@@%+-::......:-+#@@@@*::.......:::::...</text>
-      <text x="657" y="184.8" class="ascii-row eye-open" fill="#B85300">.............::::-%@%#*==:::.:-==:=*%@@@-::...............</text>
-      <text x="657" y="194.0" class="ascii-row" fill="#2B241C">............:::::-*@****+===:===++=+*@@*:::::.......:.....</text>
-      <text x="657" y="203.2" class="ascii-row" fill="#2B241C">...........::::::-=*+==---+=:=---=+=+%*=-:::::::....:.....</text>
-      <text x="657" y="212.4" class="ascii-row" fill="#2B241C">...........::::::-:+=::::==::-=::::-=*:-:::::...:::::.....</text>
-      <text x="657" y="221.6" class="ascii-row" fill="#2B241C">............:::::--*+-:.:=+--==:..:-*=:-::::..............</text>
-      <text x="657" y="230.8" class="ascii-row" fill="#2B241C">.............::::-:+*=:+**#++#++=:-+#--:::::....::::......</text>
-      <text x="657" y="240.0" class="ascii-row" fill="#2B241C">.............:::::--++-+#*-:-=+*+--++:::::::.::::::::.....</text>
-      <text x="657" y="249.2" class="ascii-row" fill="#2B241C">..........:::::::---=*+-:+=====::=*#=::::::..:::::::......</text>
-      <text x="657" y="258.4" class="ascii-row" fill="#2B241C">............:::::----+%#=::::::=*##*---:::::::::::::......</text>
-      <text x="657" y="267.6" class="ascii-row" fill="#2B241C">............:::::----=*%@#****###+=+----:::::.............</text>
-      <text x="657" y="276.8" class="ascii-row" fill="#2B241C">........::::::::::----+=#%#*#**+-:==:#=:::::..............</text>
-      <text x="657" y="286.0" class="ascii-row" fill="#2B241C">.........::::::::::-+===++-:::-:::-.:@@+:...::::..........</text>
-      <text x="657" y="295.2" class="ascii-row" fill="#2B241C">........::::..::-+*%@+.=-=-::::::. .*@@@%*=-:..::::.......</text>
-      <text x="657" y="304.4" class="ascii-row" fill="#2B241C">..........::-+#%@@@@@*..:--::::.   -@@@@@@@@%*=-:.........</text>
-      <text x="657" y="313.6" class="ascii-row" fill="#2B241C">......:-=*#%@@@@@@@@@*.  .:::.    .%@@@@@@@@@@@%#*+-::....</text>
-      <text x="657" y="322.8" class="ascii-row" fill="#2B241C">...:=+#%%%%%%%%@@@@@@+..=##*#+:  .*@@@@@@@@%%%%%%%###+=-:.</text>
-      <text x="657" y="332.0" class="ascii-row" fill="#2B241C">...=****####%%%%%@@@@+..*@%%%@%. -@@@@@@@%%%%####*******+-</text>
-      <text x="657" y="341.2" class="ascii-row" fill="#2B241C">..:*++****#####%%%%%@+. .#@#@#:..#@%%%%%%%#####****++++===</text>
-      <text x="657" y="350.4" class="ascii-row" fill="#2B241C">..-+=+++*****#####%%@+. .-@#%.  -@%%%%%######****++++====-</text>
-      <text x="657" y="359.6" class="ascii-row" fill="#2B241C">..====++++******####%+. .##*%- .#%########****+++++=====--</text>
-        <!-- Single Reveal Scan Line -->
-        <rect x="646" y="38" width="322" height="2.5" fill="url(#scanGrad)" class="scan-line"/>
+    <!-- Right-Side Animated Laptop + Android Phone Screen Mockup -->
+    <g class="devices-stage">
+      <!-- Laptop Body -->
+      <rect x="556" y="76" width="302" height="196" rx="12" fill="#334155" stroke="#93C5FD" stroke-width="1.5"/>
+      <rect x="566" y="86" width="282" height="176" rx="7" fill="#0F172A"/>
+      <!-- Laptop Top Bar -->
+      <rect x="566" y="86" width="282" height="22" rx="7" fill="#161F30"/>
+      <circle cx="580" cy="97" r="3.2" fill="#EF4444"/>
+      <circle cx="591" cy="97" r="3.2" fill="#F59E0B"/>
+      <circle cx="602" cy="97" r="3.2" fill="#34D399"/>
+      <text x="708" y="100.5" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94A3B8">workspace — api-engine.ts</text>
+
+      <!-- Live Animated Code Lines on Laptop -->
+      <g class="code-l1">
+        <text x="578" y="128" class="code-key">const</text>
+        <text x="615" y="128" class="code-txt">developer = &#123;</text>
       </g>
-      <!-- Minimal Portrait Caption Tag -->
-      <rect x="734" y="371" width="146" height="20" rx="10" fill="#FFF8DF" stroke="#E8C98F" stroke-width="1"/>
-      <text x="807" y="384.5" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="600" fill="#A94700" letter-spacing="1">ASCII · IDENTITY</text>
+      <g class="code-l2">
+        <text x="592" y="148" class="code-txt">stack: ['React', 'Next', 'Node', 'Python'],</text>
+      </g>
+      <g class="code-l3">
+        <text x="592" y="168" class="code-txt">mobile: ['Android', 'Kotlin', 'HTTP API'],</text>
+      </g>
+      <g class="code-l4">
+        <text x="592" y="188" class="code-txt">focus: 'AI &amp; Automation Systems'</text>
+      </g>
+      <g class="code-l5">
+        <text x="578" y="208" class="code-txt">&#125;;</text>
+        <rect x="578" y="222" width="256" height="26" rx="6" fill="#0F1D2E" stroke="#1E3A5F" stroke-width="1"/>
+        <text x="588" y="238.5" class="code-ok">❯ BUILD PASSING · SYNCING ANDROID</text>
+        <rect x="814" y="229" width="6" height="12" rx="1" fill="#38BDF8" class="term-blink"/>
+      </g>
+
+      <!-- Laptop Base -->
+      <path d="M 534 274 L 880 274 L 892 288 C 892 292 888 294 882 294 L 532 294 C 526 294 522 292 522 288 Z" fill="#334155" stroke="#93C5FD" stroke-width="1.2"/>
+      <rect x="676" y="278" width="62" height="4" rx="2" fill="#475569"/>
+
+      <!-- Animated API Sync Line from Laptop to Android Phone -->
+      <path d="M 812 246 C 836 246 842 262 854 262" fill="none" stroke="#0284C7" stroke-width="1.6" class="dash-sync"/>
+      <circle r="3.2" fill="#059669">
+        <animateMotion dur="2s" repeatCount="indefinite" path="M 812 246 C 836 246 842 262 854 262"/>
+      </circle>
+
+      <!-- Android Smartphone Mockup (Foreground Right) -->
+      <g class="float-phone">
+        <rect x="836" y="138" width="124" height="224" rx="20" fill="#334155" stroke="url(#skAccent)" stroke-width="1.8"/>
+        <rect x="844" y="148" width="108" height="204" rx="14" fill="#0F172A"/>
+        <!-- Camera Notch -->
+        <rect x="880" y="153" width="36" height="5" rx="2.5" fill="#1E293B"/>
+
+        <!-- Android App Header -->
+        <rect x="852" y="166" width="92" height="28" rx="7" fill="#162033"/>
+        <circle cx="864" cy="180" r="5" fill="#059669"/>
+        <text x="875" y="178" class="app-hdr">Android App</text>
+        <text x="875" y="189" class="app-sub">OTP Gateway</text>
+
+        <!-- App Live Signal Card -->
+        <rect x="852" y="202" width="92" height="48" rx="8" fill="#111C2E" stroke="#1E3A5F" stroke-width="1"/>
+        <text x="860" y="217" font-family="Consolas, monospace" font-size="8.5" fill="#38BDF8">POST /api/sms</text>
+        <rect x="860" y="225" width="76" height="6" rx="3" fill="#1E293B"/>
+        <rect x="860" y="225" width="56" height="6" rx="3" fill="url(#skAccent)">
+          <animate attributeName="width" values="18;76;54;76" dur="3.6s" repeatCount="indefinite"/>
+        </rect>
+        <text x="860" y="243" font-family="Consolas, monospace" font-size="8" fill="#34D399">200 OK · 42ms</text>
+
+        <!-- App Metric Pills -->
+        <rect x="852" y="258" width="43" height="36" rx="7" fill="#161F30"/>
+        <text x="873" y="275" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#38BDF8">KT</text>
+        <text x="873" y="287" text-anchor="middle" font-family="Consolas, monospace" font-size="7.5" fill="#94A3B8">Kotlin</text>
+
+        <rect x="901" y="258" width="43" height="36" rx="7" fill="#161F30"/>
+        <text x="922" y="275" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#818CF8">AI</text>
+        <text x="922" y="287" text-anchor="middle" font-family="Consolas, monospace" font-size="7.5" fill="#94A3B8">Auto</text>
+
+        <!-- Bottom Action Bar -->
+        <rect x="852" y="304" width="92" height="24" rx="12" fill="url(#skAccent)" fill-opacity="0.22" stroke="#0284C7" stroke-width="1"/>
+        <text x="898" y="319.5" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" font-weight="700" fill="#E2E8F0">ACTIVE · SYNC</text>
+        <!-- Home Indicator -->
+        <rect x="880" y="342" width="36" height="3.5" rx="1.75" fill="#475569"/>
+      </g>
     </g>
 
-    <!-- Outer Card Border -->
-    <rect x="1" y="1" width="998" height="418" rx="17" fill="none" stroke="#E5DFD3" stroke-width="1.5"/>
+    <rect x="1" y="1" width="998" height="418" rx="17" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
   </g>
 </svg>

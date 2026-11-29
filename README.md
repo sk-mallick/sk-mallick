@@ -1,198 +1,237 @@
-<!-- 01. CINEMATIC ANIMATED HERO (CODE MASTER SK — Auto Dark/Light Theme) -->
+<!-- 01. CINEMATIC ANIMATED HERO (SK Monogram Intro -> Identity + Live Laptop & Android Screen) -->
 <p align="center">
   <a href="https://sk-mallick.site/" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/hero-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/generated/hero-light.svg">
-      <img alt="Code Master SK — Subham Kumar Mallick, Software Developer | AI & Automation" src="./assets/generated/hero-light.svg" width="100%" />
+      <img alt="Code Master SK — Subham Kumar Mallick, Software Developer | AI & Automation" src="./assets/generated/hero-dark.svg" width="100%" />
     </picture>
   </a>
 </p>
 
-<!-- 02. PROFESSIONAL NAVIGATION -->
+<!-- 02. NAVIGATION BAR -->
 <p align="center">
-  <a href="https://sk-mallick.site/" target="_blank" aria-label="Official Website">
-    <img src="https://img.shields.io/badge/Website-1D1B18?style=for-the-badge&logo=googlechrome&logoColor=FFE36A" alt="Website" />
+  <a href="https://sk-mallick.site/" target="_blank" aria-label="Website">
+    <img src="https://img.shields.io/badge/Website-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Website" />
   </a>
   <a href="https://dev.sk-mallick.site/" target="_blank" aria-label="Developer Portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-1D1B18?style=for-the-badge&logo=vercel&logoColor=FF922E" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=818CF8" alt="Portfolio" />
   </a>
   <a href="https://github.com/sk-mallick?tab=repositories" target="_blank" aria-label="GitHub Repositories">
-    <img src="https://img.shields.io/badge/Repositories-1D1B18?style=for-the-badge&logo=github&logoColor=FFF1B8" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="Repositories" />
   </a>
   <a href="https://in.linkedin.com/in/subham-kumar-mallick" target="_blank" aria-label="LinkedIn">
-    <img src="https://img.shields.io/badge/LinkedIn-1D1B18?style=for-the-badge&logo=linkedin&logoColor=FFE36A" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/codemaster_sk/" target="_blank" aria-label="Instagram">
-    <img src="https://img.shields.io/badge/Instagram-1D1B18?style=for-the-badge&logo=instagram&logoColor=FF922E" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=818CF8" alt="Instagram" />
   </a>
   <a href="https://sk-mallick.site/contact" target="_blank" aria-label="Contact">
-    <img src="https://img.shields.io/badge/Contact-A94700?style=for-the-badge&logo=maildotru&logoColor=FFFDF7" alt="Contact" />
+    <img src="https://img.shields.io/badge/Contact-0284C7?style=for-the-badge&logo=maildotru&logoColor=F8FAFC" alt="Contact" />
   </a>
 </p>
 
-<p align="center">
-  <sub>Building real-world digital solutions and open-source tools · Bhubaneswar, India</sub>
-</p>
-
-<!-- Animated Brand Divider -->
+<!-- Animated Separator -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/divider-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/generated/divider-light.svg">
-    <img alt="" src="./assets/generated/divider-light.svg" width="100%" />
+    <img alt="" src="./assets/generated/divider-dark.svg" width="100%" />
   </picture>
 </p>
 
-<!-- 03. DEVELOPER RESOURCES -->
-## Developer Resources
+<!-- 03. DEVELOPER RESOURCES (ANIMATED SVG CARDS) -->
+<h3 align="center">Developer Resources</h3>
 
 <p align="center">
   <a href="https://github.com/sk-mallick/Free-OTP-Gateway" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/resource-otp-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/generated/resource-otp-light.svg">
-      <img alt="Free OTP Gateway — Self-hosted Android SMS and OTP API Gateway" src="./assets/generated/resource-otp-light.svg" width="100%" />
+      <img alt="Free OTP Gateway — Self-hosted Android SMS and OTP API Gateway" src="./assets/generated/resource-otp-dark.svg" width="100%" />
     </picture>
   </a>
 </p>
 
-| Resource | Type | Description | Link |
-| :--- | :--- | :--- | :--- |
-| **Free OTP Gateway** | Open-Source Software (`Kotlin`) | Self-hosted Android SMS &amp; OTP API gateway for development and testing (carrier limits apply). | [GitHub Repository →](https://github.com/sk-mallick/Free-OTP-Gateway) |
-| **DPDP Act &amp; Rules — Detailed Guide** | PDF Documentation (`CODE MASTER SK`) | Structured PDF guide covering India's Digital Personal Data Protection Act and Rules. | [Read PDF Guide →](https://sk-mallick.site/assets/images/DPDP_Act_Rules_Detailed_Guide_CODE_MASTER_SK.pdf) |
+<p align="center">
+  <a href="https://sk-mallick.site/assets/images/DPDP_Act_Rules_Detailed_Guide_CODE_MASTER_SK.pdf" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/resource-dpdp-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/resource-dpdp-light.svg">
+      <img alt="DPDP Act and Rules Detailed Guide PDF" src="./assets/generated/cards/resource-dpdp-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
----
-
-<!-- 04. SELECTED LIVE PROJECTS -->
-## Selected Live Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://sk-mallick-englishjibi.page.gd/">EnglishJibi Student Portal ↗</a></h3>
-      <sub><code>Education Technology · Full Stack Application</code></sub>
-      <p>Interactive learning, practice and student assessment platform.</p>
-      <a href="https://sk-mallick-englishjibi.page.gd/">Live Demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://sparkfitness.in/">Spark Fitness ↗</a></h3>
-      <sub><code>Business Website · Fitness</code></sub>
-      <p>Professional fitness and gym website built for real-world brand presence.</p>
-      <a href="https://sparkfitness.in/">Live Site</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://rndconstructions.in/">RN Design &amp; Construction ↗</a></h3>
-      <sub><code>Business Website · Architecture</code></sub>
-      <p>Construction services and architectural project showcase.</p>
-      <a href="https://rndconstructions.in/">Live Site</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://sk-mallick.github.io/codemaster-sk/">Code Master SK Studio ↗</a></h3>
-      <sub><code>Digital Development Studio</code></sub>
-      <p>Official professional portfolio and digital development studio.</p>
-      <a href="https://sk-mallick.github.io/codemaster-sk/">Live Studio</a> · <a href="https://github.com/sk-mallick/codemaster-sk">Source</a>
-    </td>
-  </tr>
-</table>
-
-<details>
-  <summary><b>More Live Websites &amp; Current Public Engineering Repositories (7 projects)</b></summary>
-  <br/>
-
-  **Additional Live Projects**
-
-  | Project | Category | Description | Links |
-  | :--- | :--- | :--- | :--- |
-  | **Purvaansh Preschool** | Educational Website | Educational website showcasing preschool programmes and admissions. | [Live Site →](https://skcoder001.github.io/Purvaansh-Preschool) |
-  | **Trident ACM Student Chapter** | Technical Community | Student community, technical events and hackathons. | [Live Site →](https://skcoder001.github.io/acm-draft) |
-  | **Sunita Makeover Academy** | Professional Services | Beauty academy and professional services website. | [Live Site →](https://sk-mallick.github.io/sunitamakeover/) |
-  | **Personal Developer Portfolio** | Developer Portfolio | Technical skills, professional work and live projects. | [dev.sk-mallick.site →](https://dev.sk-mallick.site/) · [Mirror](https://sk-coder-001.netlify.app/) |
-
-  **Current Public Engineering Repositories**
-
-  | Repository | Primary Language | Description | Link |
-  | :--- | :--- | :--- | :--- |
-  | **Free-OTP-Gateway** | `Kotlin` | High-performance Android SMS &amp; OTP Gateway with local HTTP API for development and testing. | [Repository →](https://github.com/sk-mallick/Free-OTP-Gateway) |
-  | **TAT-Sangam** | `HTML / Web` | Student-focused digital ecosystem for Trident Academy of Technology. | [Repository →](https://github.com/sk-mallick/TAT-Sangam) |
-  | **Device-Connect** | `Kotlin` | Cross-device connectivity and utility application. | [Repository →](https://github.com/sk-mallick/Device-Connect) |
-
-</details>
-
-<!-- Animated Brand Divider -->
+<!-- Animated Separator -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/divider-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/generated/divider-light.svg">
-    <img alt="" src="./assets/generated/divider-light.svg" width="100%" />
+    <img alt="" src="./assets/generated/divider-dark.svg" width="100%" />
   </picture>
 </p>
 
-<!-- 05. COMPACT DEVELOPER TERMINAL & ENGINEERING IDENTITY -->
-## Developer Console
+<!-- 04. SELECTED LIVE PROJECTS (RESPONSIVE ANIMATED SVG CARDS) -->
+<h3 align="center">Selected Live Projects</h3>
+
+<p align="center">
+  <a href="https://sk-mallick-englishjibi.page.gd/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-englishjibi-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-englishjibi-light.svg">
+      <img alt="EnglishJibi Student Portal" src="./assets/generated/cards/project-englishjibi-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://sparkfitness.in/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-sparkfitness-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-sparkfitness-light.svg">
+      <img alt="Spark Fitness" src="./assets/generated/cards/project-sparkfitness-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://rndconstructions.in/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-rnconstructions-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-rnconstructions-light.svg">
+      <img alt="RN Design and Construction" src="./assets/generated/cards/project-rnconstructions-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://sk-mallick.github.io/codemaster-sk/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-codemaster-studio-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-codemaster-studio-light.svg">
+      <img alt="Code Master SK Studio" src="./assets/generated/cards/project-codemaster-studio-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<details>
+  <summary><b>More Live Projects (Animated SVG Cards)</b></summary>
+  <br/>
+
+  <p align="center">
+    <a href="https://skcoder001.github.io/Purvaansh-Preschool" target="_blank">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-purvaansh-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-purvaansh-light.svg">
+        <img alt="Purvaansh Preschool" src="./assets/generated/cards/project-purvaansh-dark.svg" width="100%" />
+      </picture>
+    </a>
+  </p>
+
+  <p align="center">
+    <a href="https://skcoder001.github.io/acm-draft" target="_blank">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-trident-acm-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-trident-acm-light.svg">
+        <img alt="Trident ACM Student Chapter" src="./assets/generated/cards/project-trident-acm-dark.svg" width="100%" />
+      </picture>
+    </a>
+  </p>
+
+  <p align="center">
+    <a href="https://sk-mallick.github.io/sunitamakeover/" target="_blank">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-sunita-makeover-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-sunita-makeover-light.svg">
+        <img alt="Sunita Makeover Academy" src="./assets/generated/cards/project-sunita-makeover-dark.svg" width="100%" />
+      </picture>
+    </a>
+  </p>
+
+  <p align="center">
+    <a href="https://dev.sk-mallick.site/" target="_blank">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-dev-portfolio-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-dev-portfolio-light.svg">
+        <img alt="Personal Developer Portfolio" src="./assets/generated/cards/project-dev-portfolio-dark.svg" width="100%" />
+      </picture>
+    </a>
+  </p>
+
+</details>
+
+<!-- Animated Separator -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/generated/divider-light.svg">
+    <img alt="" src="./assets/generated/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<!-- 05. COMPACT DEVELOPER CONSOLE -->
+<h3 align="center">Developer Console</h3>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/terminal-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/generated/terminal-light.svg">
-    <img alt="Subham Kumar Mallick — Compact Developer Console" src="./assets/generated/terminal-light.svg" width="100%" />
+    <img alt="Subham Kumar Mallick — Developer Console" src="./assets/generated/terminal-dark.svg" width="100%" />
   </picture>
 </p>
 
-<!-- 06. TECHNOLOGY STACK (SELF-HOSTED ENGINEERING TOOLKIT) -->
-## Engineering Toolkit
+<!-- 06. SELF-HOSTED ENGINEERING TOOLKIT -->
+<h3 align="center">Engineering Toolkit</h3>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/stack-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/generated/stack-light.svg">
-    <img alt="Verified Engineering Toolkit — Languages, Frameworks, Databases, and Tools" src="./assets/generated/stack-light.svg" width="100%" />
+    <img alt="Verified Engineering Toolkit" src="./assets/generated/stack-dark.svg" width="100%" />
   </picture>
 </p>
 
-<!-- 07. ANIMATED ENGINEERING WORKFLOW -->
-## Engineering Lifecycle
+<!-- 07. ANIMATED ENGINEERING LIFECYCLE -->
+<h3 align="center">Engineering Lifecycle</h3>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/workflow-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/generated/workflow-light.svg">
-    <img alt="Engineering Lifecycle: Plan, Design, Develop, Integrate, Test, Deploy" src="./assets/generated/workflow-light.svg" width="100%" />
+    <img alt="Engineering Lifecycle: Plan, Design, Develop, Integrate, Test, Deploy" src="./assets/generated/workflow-dark.svg" width="100%" />
   </picture>
 </p>
 
-<!-- 08. GITHUB ACTIVITY & ANALYTICS (ENGINEERING ACTIVITY SIGNAL + SOURCE CODE IDENTITY) -->
-## Engineering Activity Signal &amp; Source Code Identity
+<!-- 08. ENGINEERING ACTIVITY SIGNAL & SOURCE CODE IDENTITY -->
+<h3 align="center">Engineering Activity Signal</h3>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/activity-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/generated/activity-light.svg">
-    <img alt="Engineering Activity Signal and Source Code Identity" src="./assets/generated/activity-light.svg" width="100%" />
+    <img alt="Engineering Activity Signal and Source Code Identity" src="./assets/generated/activity-dark.svg" width="100%" />
   </picture>
 </p>
 
-<!-- 09. EXPANDABLE ADDITIONAL INFORMATION -->
+<!-- 09. AUTOMATED LEGACY TELEMETRY & DOCS -->
 <details>
-  <summary><b>Automated Profile Telemetry, Legacy Terminal &amp; Architecture Notes</b></summary>
+  <summary><b>Automated Telemetry &amp; Archive</b></summary>
   <br/>
-
-  - **Automated Analytics Pipeline**: Scheduled GitHub Actions runs [`today.py`](today.py) and [`scripts/generate_activity.py`](scripts/generate_activity.py) to refresh verified public metrics while keeping static brand animations untouched unless configuration changes.
-  - **Original Automated Terminal Snapshot** (maintained by `today.py`):
 
   <p align="center">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
       <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg">
-      <img alt="Automated Legacy Terminal Stats" src="./light_mode.svg" width="100%" />
+      <img alt="Automated Legacy Terminal Stats" src="./dark_mode.svg" width="100%" />
     </picture>
   </p>
 
-  - **Documentation &amp; Archive**:
-    - [Design System](docs/DESIGN_SYSTEM.md) · [Animation Timeline](docs/ANIMATION_TIMELINE.md) · [Archived Classic README](README.old.md)
-    - Static hero fallbacks: [`hero-static-dark.svg`](assets/generated/hero-static-dark.svg) · [`hero-static-light.svg`](assets/generated/hero-static-light.svg)
+  <p align="center">
+    <a href="docs/DESIGN_SYSTEM.md">Design System</a> ·
+    <a href="docs/ANIMATION_TIMELINE.md">Animation Timeline</a> ·
+    <a href="README.old.md">Archived Classic README</a>
+  </p>
 
 </details>
 
@@ -204,7 +243,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/footer-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/generated/footer-light.svg">
-      <img alt="Designed and Engineered by Subham Kumar Mallick — CODE MASTER SK" src="./assets/generated/footer-light.svg" width="100%" />
+      <img alt="Designed and Engineered by Subham Kumar Mallick — CODE MASTER SK" src="./assets/generated/footer-dark.svg" width="100%" />
     </picture>
   </a>
 </p>

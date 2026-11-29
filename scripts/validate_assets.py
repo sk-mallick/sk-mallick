@@ -21,7 +21,7 @@ README = ROOT / "README.md"
 
 def main() -> int:
     errors: list[str] = []
-    svgs = sorted(GEN_DIR.glob("*.svg"))
+    svgs = sorted(GEN_DIR.rglob("*.svg"))
     if not svgs:
         print("FAIL: No generated SVGs found in assets/generated/")
         return 1
