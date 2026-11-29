@@ -1,0 +1,90 @@
+{
+  "featured": [
+    {
+      "id": "englishjibi",
+      "title": "EnglishJibi Student Portal",
+      "category": "Education Technology · Full Stack",
+      "description": "Interactive learning, practice and student assessment platform.",
+      "liveUrl": "https://sk-mallick-englishjibi.page.gd/",
+      "icon": "graduation"
+    },
+    {
+      "id": "spark-fitness",
+      "title": "Spark Fitness",
+      "category": "Business Website · Fitness",
+      "description": "Professional fitness and gym website.",
+      "liveUrl": "https://sparkfitness.in/",
+      "icon": "flame"
+    },
+    {
+      "id": "rn-constructions",
+      "title": "RN Design & Construction",
+      "category": "Business Website · Architecture",
+      "description": "Construction services and architectural project showcase.",
+      "liveUrl": "https://rndconstructions.in/",
+      "icon": "building"
+    },
+    {
+      "id": "codemaster-studio",
+      "title": "Code Master SK Studio",
+      "category": "Digital Development Studio",
+      "description": "Official professional portfolio and digital development studio.",
+      "liveUrl": "https://sk-mallick.github.io/codemaster-sk/",
+      "repoUrl": "https://github.com/sk-mallick/codemaster-sk",
+      "icon": "layers"
+    }
+  ],
+  "additional": [
+    {
+      "id": "purvaansh",
+      "title": "Purvaansh Preschool",
+      "category": "Educational Website",
+      "description": "Educational website showcasing preschool programmes and admissions.",
+      "liveUrl": "https://skcoder001.github.io/Purvaansh-Preschool"
+    },
+    {
+      "id": "trident-acm",
+      "title": "Trident ACM Student Chapter",
+      "category": "Technical Community",
+      "description": "Student community, technical events and hackathons.",
+      "liveUrl": "https://skcoder001.github.io/acm-draft"
+    },
+    {
+      "id": "sunita-makeover",
+      "title": "Sunita Makeover Academy",
+      "category": "Professional Services Website",
+      "description": "Beauty academy and professional services website.",
+      "liveUrl": "https://sk-mallick.github.io/sunitamakeover/"
+    },
+    {
+      "id": "dev-portfolio",
+      "title": "Personal Developer Portfolio",
+      "category": "Developer Portfolio",
+      "description": "Technical skills, professional work and live projects.",
+      "liveUrl": "https://dev.sk-mallick.site/",
+      "altUrl": "https://sk-coder-001.netlify.app/"
+    }
+  ],
+  "currentEngineering": [
+    {
+      "title": "Free-OTP-Gateway",
+      "language": "Kotlin",
+      "stars": 25,
+      "description": "High-performance Android SMS & OTP Gateway with local HTTP API for development and testing.",
+      "repoUrl": "https://github.com/sk-mallick/Free-OTP-Gateway"
+    },
+    {
+      "title": "TAT-Sangam",
+      "language": "HTML / Web",
+      "description": "Student-focused digital ecosystem for Trident Academy of Technology.",
+      "repoUrl": "https://github.com/sk-mallick/TAT-Sangam"
+    },
+    {
+      "title": "Device-Connect",
+      "language": "Kotlin",
+      "stars": 1,
+      "description": "Cross-device connectivity and utility project.",
+      "repoUrl": "https://github.com/sk-mallick/Device-Connect"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="Compact Developer Console — Subham Kumar Mallick">
+  <defs>
+    <clipPath id="termClip">
+      <rect width="1000" height="320" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .hdr { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11.5px; fill: #B5ADA0; }
+    .cmd { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 13.5px; font-weight: 600; fill: #FFF8E8; }
+    .prompt { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 13.5px; font-weight: 700; fill: #FF922E; }
+    .k { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 13px; font-weight: 600; fill: #FFB566; }
+    .v { font-family: 'Inter', 'Segoe UI', -apple-system, sans-serif; font-size: 13.5px; font-weight: 500; fill: #FFF8E8; }
+    .ok { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12.5px; fill: #6EE7B7; }
+    .cursor { animation: blink 1.1s step-end infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; opacity: 1; } }
+  </style>
+
+  <g clip-path="url(#termClip)">
+    <rect width="1000" height="320" fill="#1D1B18"/>
+
+    <!-- Top Terminal Chrome -->
+    <rect width="1000" height="38" fill="#262421"/>
+    <line x1="0" y1="38" x2="1000" y2="38" stroke="#39342C" stroke-width="1"/>
+    <circle cx="24" cy="19" r="5" fill="#EF4444" fill-opacity="0.85"/>
+    <circle cx="42" cy="19" r="5" fill="#F59E0B" fill-opacity="0.85"/>
+    <circle cx="60" cy="19" r="5" fill="#10B981" fill-opacity="0.85"/>
+    <text x="500" y="23" text-anchor="middle" class="hdr">sk-mallick@workspace — bash — 100×32</text>
+
+    <!-- Command 1 -->
+    <text x="26" y="72" class="prompt">sk-mallick@workspace:~$</text>
+    <text x="228" y="72" class="cmd">whoami</text>
+
+    <!-- Aligned Identity Output -->
+    <text x="34" y="104" class="k">Name</text><text x="164" y="104" class="v">Subham Kumar Mallick</text>
+    <text x="34" y="128" class="k">Role</text><text x="164" y="128" class="v">Software Developer · AI &amp; Automation</text>
+    <text x="34" y="152" class="k">Education</text><text x="164" y="152" class="v">Trident Academy of Technology</text>
+    <text x="34" y="176" class="k">Location</text><text x="164" y="176" class="v">Bhubaneswar, India</text>
+    <text x="34" y="200" class="k">Stack</text><text x="164" y="200" class="v">JavaScript · Python · C++ · Kotlin · React · Next.js · Express</text>
+    <text x="34" y="224" class="k">Interests</text><text x="164" y="224" class="v">Open Source · Backend Systems · Problem Solving · AI &amp; Automation</text>
+    <text x="34" y="248" class="k">Languages</text><text x="164" y="248" class="v">English · Hindi · Odia</text>
+
+    <!-- Subtle Divider -->
+    <line x1="26" y1="266" x2="974" y2="266" stroke="#39342C" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <!-- Command 2: Sync Status -->
+    <text x="26" y="294" class="prompt">sk-mallick@workspace:~$</text>
+    <text x="228" y="294" class="cmd">status</text>
+    <text x="294" y="294" class="ok">✓ Profile data synchronized (2026-11-29 UTC)</text>
+    <rect x="960" y="281" width="8" height="15" rx="1.5" fill="#FF922E" class="cursor"/>
+
+    <rect x="1" y="1" width="998" height="318" rx="13" fill="none" stroke="#60472D" stroke-width="1.2"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "resources": [
+    {
+      "id": "free-otp-gateway",
+      "type": "open-source",
+      "badge": "OPEN SOURCE · ANDROID / HTTP API",
+      "title": "Free OTP Gateway",
+      "description": "Self-hosted Android SMS & OTP API gateway for development and testing (subject to carrier limits).",
+      "url": "https://github.com/sk-mallick/Free-OTP-Gateway",
+      "language": "Kotlin",
+      "stars": 25,
+      "flow": ["Dev App", "HTTP API", "Android Gateway", "SMS"]
+    },
+    {
+      "id": "dpdp-guide",
+      "type": "document",
+      "badge": "PDF RESOURCE · CODE MASTER SK",
+      "title": "DPDP Act & Rules — Detailed Guide",
+      "description": "Structured PDF reference covering India's Digital Personal Data Protection Act and Rules, published under CODE MASTER SK.",
+      "url": "https://sk-mallick.site/assets/images/DPDP_Act_Rules_Detailed_Guide_CODE_MASTER_SK.pdf"
+    }
+  ]
+}

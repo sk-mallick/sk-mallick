@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-label="Code Master SK — Subham Kumar Mallick, Software Developer | AI &amp; Automation">
+  <defs>
+    <!-- Original Website SK Logo Gradients -->
+    <linearGradient id="skLogoBg" x1="12" y1="8" x2="88" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#272420"/>
+      <stop offset="100%" stop-color="#141311"/>
+    </linearGradient>
+    <linearGradient id="skAccent" x1="56" y1="26" x2="82" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE36A"/>
+      <stop offset="100%" stop-color="#FF922E"/>
+    </linearGradient>
+    <radialGradient id="skLogoGlow" cx="84" cy="16" r="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF922E" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FF922E" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm Ambient Background Lighting -->
+    <radialGradient id="heroWarmGlow" cx="18%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#FF922E" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FF922E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="portraitGlow" cx="82%" cy="52%" r="40%">
+      <stop offset="0%" stop-color="#FFE36A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFE36A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFE36A"/>
+      <stop offset="55%" stop-color="#FF922E"/>
+      <stop offset="100%" stop-color="#FF922E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF922E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF922E" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF922E" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="fineGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#EAE2D2" stroke-width="0.7"/>
+    </pattern>
+
+    <clipPath id="heroClip">
+      <rect x="0" y="0" width="1000" height="420" rx="18"/>
+    </clipPath>
+    <clipPath id="brandTypeClip">
+      <rect x="48" y="132" height="72" class="brand-clip-rect"/>
+    </clipPath>
+    <clipPath id="portraitClip">
+      <rect x="646" y="36" width="322" height="348" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .brand-title {
+      font-family: 'Poppins', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 50px;
+      font-weight: 800;
+      fill: #191919;
+      letter-spacing: -0.6px;
+    }
+    .brand-tagline {
+      font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16.5px;
+      font-weight: 600;
+      fill: #A94700;
+      letter-spacing: 3.2px;
+    }
+    .person-name {
+      font-family: 'Poppins', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 33px;
+      font-weight: 700;
+      fill: #191919;
+      letter-spacing: -0.3px;
+    }
+    .person-role {
+      font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 19px;
+      font-weight: 500;
+      fill: #6E685C;
+      letter-spacing: 0.2px;
+    }
+    .meta-text {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 500;
+      fill: #6E685C;
+      letter-spacing: 0.4px;
+    }
+    .ascii-row {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;
+      font-size: 8.5px;
+      white-space: pre;
+    }
+
+    .logo-stage { transform: translate(52px, 54px) scale(0.62); opacity: 1; }
+    .sk-p1, .sk-p2, .sk-p3 { stroke-dashoffset: 0; }
+    .identity-group { transform: translate(0px, 0px); }
+    .brand-clip-rect { width: 470px; }
+    .type-cursor, .scan-line { opacity: 0; }
+    .line-2, .line-3, .line-4, .meta-pill, .portrait-panel, .ascii-row { opacity: 1; }
+    .accent-rule { opacity: 1; transform: scaleX(1); }
+
+  </style>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Base Warm Surface -->
+    <rect width="1000" height="420" fill="#FFFDF7"/>
+    <rect width="1000" height="420" fill="url(#fineGrid)" opacity="0.55"/>
+    <rect width="1000" height="420" fill="url(#heroWarmGlow)"/>
+    <rect width="1000" height="420" fill="url(#portraitGlow)"/>
+
+    <!-- Subtle Geometric Corner Accents -->
+    <path d="M 18 34 L 18 18 L 34 18" fill="none" stroke="#E8C98F" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 982 34 L 982 18 L 966 18" fill="none" stroke="#E8C98F" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 18 386 L 18 402 L 34 402" fill="none" stroke="#E8C98F" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 982 386 L 982 402 L 966 402" fill="none" stroke="#E8C98F" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Original SK Monogram Container (Scenes 1 -> 2 -> 3 -> 6) -->
+    <g class="logo-stage">
+      <rect x="3" y="3" width="94" height="94" rx="24" fill="url(#skLogoBg)"/>
+      <rect x="3" y="3" width="94" height="94" rx="24" fill="url(#skLogoGlow)"/>
+      <rect x="3.75" y="3.75" width="92.5" height="92.5" rx="23.25" fill="none" stroke="url(#skAccent)" stroke-opacity="0.45" stroke-width="1.5"/>
+      <path class="sk-p1" pathLength="100" d="M44 35.5C44 31 39.5 28 33 28C26 28 21.5 31.5 21.5 37C21.5 43 26.5 45.5 33.5 47.5C40.5 49.5 45 52.5 45 59C45 66 39.5 70 32 70C25.5 70 21 66.8 20.5 62" fill="none" stroke="#FFF1B8" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="sk-p2" pathLength="100" d="M57 28V70" fill="none" stroke="#FFF1B8" stroke-width="8.5" stroke-linecap="round"/>
+      <path class="sk-p3" pathLength="100" d="M78.5 29.5L59.5 49L79 70" fill="none" stroke="url(#skAccent)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Four-Line Brand & Personal Identity Group (Scenes 4 -> 5 -> 6) -->
+    <g class="identity-group">
+      <!-- Line 1: Brand Name (Clip-path typing reveal) -->
+      <g clip-path="url(#brandTypeClip)">
+        <text x="52" y="184" class="brand-title">Code Master SK</text>
+      </g>
+      <rect x="54" y="143" width="4" height="46" rx="2" fill="#FF922E" class="type-cursor"/>
+
+      <!-- Line 2: Tagline -->
+      <text x="54" y="218" class="brand-tagline line-2">DESIGN. ENGINEER. BUILD.</text>
+
+      <!-- Warm Accent Rule -->
+      <rect x="52" y="232" width="320" height="2.5" rx="1.25" fill="url(#ruleGrad)" class="accent-rule"/>
+      <rect x="52" y="232" width="76" height="2.5" rx="1.25" fill="#FFE36A" class="ambient-beam"/>
+
+      <!-- Line 3: Personal Name -->
+      <text x="52" y="282" class="person-name line-3">Subham Kumar Mallick</text>
+
+      <!-- Line 4: Professional Role -->
+      <text x="52" y="316" class="person-role line-4">Software Developer | AI &amp; Automation</text>
+
+      <!-- Compact Verified Context Pill -->
+      <g class="meta-pill">
+        <rect x="52" y="344" width="372" height="32" rx="16" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1"/>
+        <circle cx="70" cy="360" r="4" fill="#FF922E" class="status-dot"/>
+        <text x="84" y="364" class="meta-text">@codemaster_sk  ·  Bhubaneswar, India</text>
+      </g>
+    </g>
+
+    <!-- Right-Side Animated ASCII Portrait Panel (Scene 7 -> Scene 8) -->
+    <g class="portrait-panel">
+      <rect x="646" y="36" width="322" height="348" rx="14" fill="#FFF8E4" stroke="#E8C98F" stroke-width="1.2"/>
+      <g clip-path="url(#portraitClip)">
+      <text x="657" y="56.0" class="ascii-row" fill="#2B241C">..........................................................</text>
+      <text x="657" y="65.2" class="ascii-row" fill="#2B241C">.......................::::::::::::::.....................</text>
+      <text x="657" y="74.4" class="ascii-row" fill="#2B241C">..................::::::::::::::::::::::::................</text>
+      <text x="657" y="83.6" class="ascii-row" fill="#2B241C">...............:::::::::::::::::::::::::::::..............</text>
+      <text x="657" y="92.8" class="ascii-row" fill="#2B241C">............::::::::::::::.::....::::::::::::.............</text>
+      <text x="657" y="102.0" class="ascii-row" fill="#2B241C">...........::::..:::.::--=*#**+=--::.::::::::::...........</text>
+      <text x="657" y="111.2" class="ascii-row" fill="#2B241C">............:...::.:=*%@@@@@@@@@@@@#+-:::::::::::.........</text>
+      <text x="657" y="120.4" class="ascii-row" fill="#2B241C">..........:....:::=*@@@@@@@@@@@@@@@@@@*-.:::::::::........</text>
+      <text x="657" y="129.6" class="ascii-row" fill="#2B241C">........::.....::#@@@@@@@@@@@@@@@@@@@@@@+::..:::::::......</text>
+      <text x="657" y="138.8" class="ascii-row" fill="#2B241C">..............:-%@@@@@@@@@@@@@@@@@@@@@@@@+::::::::::......</text>
+      <text x="657" y="148.0" class="ascii-row" fill="#2B241C">..............-%@@@@@@@@@@@@@@@@@@@@@@@@@@=.:.:::::::.....</text>
+      <text x="657" y="157.2" class="ascii-row" fill="#2B241C">..............:*@@@@@@@%****=+%#@@@@@@@@@@=.:...:::::.....</text>
+      <text x="657" y="166.4" class="ascii-row eye-open" fill="#B85300">...............:=#@@@%*=-:::.:--=#@@@@@@@#::......::::....</text>
+      <text x="657" y="175.6" class="ascii-row eye-open" fill="#B85300">...............:.=@@@%+-::......:-+#@@@@*::.......:::::...</text>
+      <text x="657" y="184.8" class="ascii-row eye-open" fill="#B85300">.............::::-%@%#*==:::.:-==:=*%@@@-::...............</text>
+      <text x="657" y="194.0" class="ascii-row" fill="#2B241C">............:::::-*@****+===:===++=+*@@*:::::.......:.....</text>
+      <text x="657" y="203.2" class="ascii-row" fill="#2B241C">...........::::::-=*+==---+=:=---=+=+%*=-:::::::....:.....</text>
+      <text x="657" y="212.4" class="ascii-row" fill="#2B241C">...........::::::-:+=::::==::-=::::-=*:-:::::...:::::.....</text>
+      <text x="657" y="221.6" class="ascii-row" fill="#2B241C">............:::::--*+-:.:=+--==:..:-*=:-::::..............</text>
+      <text x="657" y="230.8" class="ascii-row" fill="#2B241C">.............::::-:+*=:+**#++#++=:-+#--:::::....::::......</text>
+      <text x="657" y="240.0" class="ascii-row" fill="#2B241C">.............:::::--++-+#*-:-=+*+--++:::::::.::::::::.....</text>
+      <text x="657" y="249.2" class="ascii-row" fill="#2B241C">..........:::::::---=*+-:+=====::=*#=::::::..:::::::......</text>
+      <text x="657" y="258.4" class="ascii-row" fill="#2B241C">............:::::----+%#=::::::=*##*---:::::::::::::......</text>
+      <text x="657" y="267.6" class="ascii-row" fill="#2B241C">............:::::----=*%@#****###+=+----:::::.............</text>
+      <text x="657" y="276.8" class="ascii-row" fill="#2B241C">........::::::::::----+=#%#*#**+-:==:#=:::::..............</text>
+      <text x="657" y="286.0" class="ascii-row" fill="#2B241C">.........::::::::::-+===++-:::-:::-.:@@+:...::::..........</text>
+      <text x="657" y="295.2" class="ascii-row" fill="#2B241C">........::::..::-+*%@+.=-=-::::::. .*@@@%*=-:..::::.......</text>
+      <text x="657" y="304.4" class="ascii-row" fill="#2B241C">..........::-+#%@@@@@*..:--::::.   -@@@@@@@@%*=-:.........</text>
+      <text x="657" y="313.6" class="ascii-row" fill="#2B241C">......:-=*#%@@@@@@@@@*.  .:::.    .%@@@@@@@@@@@%#*+-::....</text>
+      <text x="657" y="322.8" class="ascii-row" fill="#2B241C">...:=+#%%%%%%%%@@@@@@+..=##*#+:  .*@@@@@@@@%%%%%%%###+=-:.</text>
+      <text x="657" y="332.0" class="ascii-row" fill="#2B241C">...=****####%%%%%@@@@+..*@%%%@%. -@@@@@@@%%%%####*******+-</text>
+      <text x="657" y="341.2" class="ascii-row" fill="#2B241C">..:*++****#####%%%%%@+. .#@#@#:..#@%%%%%%%#####****++++===</text>
+      <text x="657" y="350.4" class="ascii-row" fill="#2B241C">..-+=+++*****#####%%@+. .-@#%.  -@%%%%%######****++++====-</text>
+      <text x="657" y="359.6" class="ascii-row" fill="#2B241C">..====++++******####%+. .##*%- .#%########****+++++=====--</text>
+        <!-- Single Reveal Scan Line -->
+        <rect x="646" y="38" width="322" height="2.5" fill="url(#scanGrad)" class="scan-line"/>
+      </g>
+      <!-- Minimal Portrait Caption Tag -->
+      <rect x="734" y="371" width="146" height="20" rx="10" fill="#FFF8DF" stroke="#E8C98F" stroke-width="1"/>
+      <text x="807" y="384.5" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="600" fill="#A94700" letter-spacing="1">ASCII · IDENTITY</text>
+    </g>
+
+    <!-- Outer Card Border -->
+    <rect x="1" y="1" width="998" height="418" rx="17" fill="none" stroke="#E5DFD3" stroke-width="1.5"/>
+  </g>
+</svg>

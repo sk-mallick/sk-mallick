@@ -1,0 +1,34 @@
+{
+  "username": "sk-mallick",
+  "fullName": "Subham Kumar Mallick",
+  "role": "Software Developer",
+  "focus": "AI & Automation",
+  "education": "Trident Academy of Technology",
+  "location": "Bhubaneswar, India",
+  "languagesSpoken": ["English", "Hindi", "Odia"],
+  "interests": ["Open Source", "Backend Systems", "Problem Solving", "AI & Automation"],
+  "stack": {
+    "languages": ["JavaScript", "Python", "C++", "Kotlin", "TypeScript", "PHP", "HTML5", "CSS3", "SCSS"],
+    "frontend": ["React", "Next.js"],
+    "backend": ["Node.js", "Express"],
+    "databases": ["MySQL"],
+    "tools": ["Git", "GitHub", "GitHub Actions", "VS Code", "Cursor", "Figma", "Linux"]
+  },
+  "verifiedSnapshot": {
+    "publicRepos": 70,
+    "nonForkRepos": 64,
+    "totalStars": 99,
+    "followers": 9,
+    "freeOtpStars": 25,
+    "languageRepoCounts": [
+      { "name": "HTML", "count": 30, "color": "#E34F26" },
+      { "name": "JavaScript", "count": 15, "color": "#F7DF1E" },
+      { "name": "CSS", "count": 4, "color": "#264DE4" },
+      { "name": "Python", "count": 3, "color": "#3776AB" },
+      { "name": "Kotlin", "count": 2, "color": "#7F52FF" },
+      { "name": "PHP", "count": 2, "color": "#777BB4" },
+      { "name": "TypeScript", "count": 1, "color": "#3178C6" },
+      { "name": "SCSS", "count": 1, "color": "#CC6699" }
+    ]
+  }
+}

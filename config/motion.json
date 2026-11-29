@@ -1,0 +1,20 @@
+{
+  "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+  "timelineMs": {
+    "scene1Opening": [0, 200],
+    "scene2LogoDraw": [200, 1200],
+    "scene3LogoZoomOut": [1200, 1750],
+    "scene4BrandTyping": [1750, 2800],
+    "scene5FourLineReveal": [2800, 4100],
+    "scene6LayoutTransform": [4100, 5200],
+    "scene7PortraitReveal": [4600, 5700],
+    "scene8AmbientStart": 5700
+  },
+  "ambient": {
+    "blinkPeriodSec": 6.5,
+    "blinkDurationMs": 180,
+    "workflowLoopSec": 8.0,
+    "activityScanSec": 7.5,
+    "gradientDriftSec": 22.0
+  }
+}

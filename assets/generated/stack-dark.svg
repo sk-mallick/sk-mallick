@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 318" width="1000" height="318" role="img" aria-label="Verified Engineering Toolkit — Languages, Frameworks, Databases, and Tools">
+  <defs>
+    <clipPath id="stClip"><rect width="1000" height="318" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .hdr { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; font-weight: 700; fill: #B5ADA0; letter-spacing: 1.4px; }
+    .cat { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; fill: #FFB566; letter-spacing: 1.1px; }
+    .item { font-family: 'Inter', 'Segoe UI', -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #FFF8E8; }
+  </style>
+  <g clip-path="url(#stClip)">
+    <rect width="1000" height="318" fill="#141311"/>
+    <text x="24" y="30" class="hdr">VERIFIED ENGINEERING TOOLKIT  //  SELF-HOSTED ASSETS</text>
+    <rect x="24" y="48" width="952" height="74" rx="12" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <text x="40" y="70" class="cat">PROGRAMMING LANGUAGES</text>
+    <rect x="40" y="82" width="110" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="54" cy="96" r="4.5" fill="#F7DF1E"/>
+    <text x="66" y="100" class="item">JavaScript</text>
+    <rect x="160" y="82" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="174" cy="96" r="4.5" fill="#3776AB"/>
+    <text x="186" y="100" class="item">Python</text>
+    <rect x="262" y="82" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="276" cy="96" r="4.5" fill="#00599C"/>
+    <text x="288" y="100" class="item">C++</text>
+    <rect x="364" y="82" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="378" cy="96" r="4.5" fill="#7F52FF"/>
+    <text x="390" y="100" class="item">Kotlin</text>
+    <rect x="466" y="82" width="110" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="480" cy="96" r="4.5" fill="#3178C6"/>
+    <text x="492" y="100" class="item">TypeScript</text>
+    <rect x="586" y="82" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="600" cy="96" r="4.5" fill="#777BB4"/>
+    <text x="612" y="100" class="item">PHP</text>
+    <rect x="688" y="82" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="702" cy="96" r="4.5" fill="#E34F26"/>
+    <text x="714" y="100" class="item">HTML5</text>
+    <rect x="790" y="82" width="118" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="804" cy="96" r="4.5" fill="#CC6699"/>
+    <text x="816" y="100" class="item">CSS3 / SCSS</text>
+    <rect x="24" y="134" width="952" height="74" rx="12" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <text x="40" y="156" class="cat">FRONTEND &amp; BACKEND ENGINEERING</text>
+    <rect x="40" y="168" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="54" cy="182" r="4.5" fill="#61DAFB"/>
+    <text x="66" y="186" class="item">React</text>
+    <rect x="142" y="168" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="156" cy="182" r="4.5" fill="#FFFFFF"/>
+    <text x="168" y="186" class="item">Next.js</text>
+    <rect x="244" y="168" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="258" cy="182" r="4.5" fill="#339933"/>
+    <text x="270" y="186" class="item">Node.js</text>
+    <rect x="346" y="168" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="360" cy="182" r="4.5" fill="#A3A3A3"/>
+    <text x="372" y="186" class="item">Express</text>
+    <rect x="448" y="168" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="462" cy="182" r="4.5" fill="#4479A1"/>
+    <text x="474" y="186" class="item">MySQL</text>
+    <rect x="550" y="168" width="140" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="564" cy="182" r="4.5" fill="#FF922E"/>
+    <text x="576" y="186" class="item">REST &amp; GraphQL</text>
+    <rect x="24" y="220" width="952" height="74" rx="12" fill="#1D1B18" stroke="#39342C" stroke-width="1.2"/>
+    <text x="40" y="242" class="cat">TOOLS, DESIGN &amp; AUTOMATION</text>
+    <rect x="40" y="254" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="54" cy="268" r="4.5" fill="#F05032"/>
+    <text x="66" y="272" class="item">Git</text>
+    <rect x="142" y="254" width="140" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="156" cy="268" r="4.5" fill="#2088FF"/>
+    <text x="168" y="272" class="item">GitHub Actions</text>
+    <rect x="292" y="254" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="306" cy="268" r="4.5" fill="#007ACC"/>
+    <text x="318" y="272" class="item">VS Code</text>
+    <rect x="394" y="254" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="408" cy="268" r="4.5" fill="#FFE36A"/>
+    <text x="420" y="272" class="item">Cursor</text>
+    <rect x="496" y="254" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="510" cy="268" r="4.5" fill="#F24E1E"/>
+    <text x="522" y="272" class="item">Figma</text>
+    <rect x="598" y="254" width="92" height="28" rx="8" fill="#262421" stroke="#39342C" stroke-width="1"/>
+    <circle cx="612" cy="268" r="4.5" fill="#FCC624"/>
+    <text x="624" y="272" class="item">Linux</text>
+    <rect x="1" y="1" width="998" height="316" rx="13" fill="none" stroke="#60472D" stroke-width="1.2"/>
+  </g>
+</svg>
