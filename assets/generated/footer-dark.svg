@@ -1,47 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 84" width="1000" height="84" role="img" aria-label="Designed and Engineered by Subham Kumar Mallick — CODE MASTER SK">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 112" width="1000" height="112" role="img" aria-label="Designed and Engineered by Subham Kumar Mallick — CODE MASTER SK">
   <defs>
-    <linearGradient id="fBg" x1="12" y1="8" x2="88" y2="92" gradientUnits="userSpaceOnUse">
+    <linearGradient id="fSkBg" x1="12" y1="8" x2="88" y2="92" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#272420"/>
       <stop offset="100%" stop-color="#141311"/>
     </linearGradient>
-    <linearGradient id="fAcc" x1="56" y1="26" x2="82" y2="74" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#818CF8"/>
+    <linearGradient id="fSkAcc" x1="56" y1="26" x2="82" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE36A"/>
+      <stop offset="100%" stop-color="#FF922E"/>
     </linearGradient>
-    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#818CF8"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="fClip"><rect width="1000" height="84" rx="14"/></clipPath>
+    <clipPath id="fClip"><rect width="1000" height="112" rx="14"/></clipPath>
   </defs>
   <style>
-    .f-main { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 13.5px; font-weight: 600; fill: #F8FAFC; }
-    .f-brand { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 11.5px; font-weight: 700; fill: #38BDF8; letter-spacing: 2.2px; }
-    .f-url { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11.5px; fill: #94A3B8; }
+    .f-main { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 13.5px; font-weight: 600; fill: #F3F4F6; }
+    .f-brand { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 11px; font-weight: 700; fill: #F9D78C; letter-spacing: 2px; }
+    .f-ts { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; fill: #A5ABB5; }
   </style>
   <g clip-path="url(#fClip)">
-    <rect width="1000" height="84" fill="#0F172A"/>
-    <rect x="0" y="0" width="1000" height="2.5" fill="url(#fLine)"/>
+    <rect width="1000" height="112" fill="#181A1E"/>
 
-    <!-- Small Original SK Icon -->
-    <g transform="translate(26, 20) scale(0.44)">
-      <rect x="3" y="3" width="94" height="94" rx="24" fill="url(#fBg)"/>
-      <rect x="3.75" y="3.75" width="92.5" height="92.5" rx="23.25" fill="none" stroke="url(#fAcc)" stroke-opacity="0.45" stroke-width="1.8"/>
-      <path d="M44 35.5C44 31 39.5 28 33 28C26 28 21.5 31.5 21.5 37C21.5 43 26.5 45.5 33.5 47.5C40.5 49.5 45 52.5 45 59C45 66 39.5 70 32 70C25.5 70 21 66.8 20.5 62" fill="none" stroke="#E2E8F0" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M57 28V70" fill="none" stroke="#E2E8F0" stroke-width="8.5" stroke-linecap="round"/>
-      <path d="M78.5 29.5L59.5 49L79 70" fill="none" stroke="url(#fAcc)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- 3 Subtle Layered Slow Ambient Waves (Below Typography) -->
+    <path fill="#A9C9FF" fill-opacity="0.14">
+      <animate attributeName="d" dur="18s" repeatCount="indefinite"
+        values="M0,84 C240,68 480,102 740,80 C870,70 940,86 1000,82 L1000,112 L0,112 Z;
+                M0,80 C260,98 500,70 760,88 C890,96 950,76 1000,84 L1000,112 L0,112 Z;
+                M0,84 C240,68 480,102 740,80 C870,70 940,86 1000,82 L1000,112 L0,112 Z"/>
+    </path>
+    <path fill="#C4B5FD" fill-opacity="0.12">
+      <animate attributeName="d" dur="15s" repeatCount="indefinite"
+        values="M0,90 C220,104 460,76 700,92 C840,100 930,84 1000,89 L1000,112 L0,112 Z;
+                M0,86 C230,74 470,102 720,84 C860,76 940,94 1000,87 L1000,112 L0,112 Z;
+                M0,90 C220,104 460,76 700,92 C840,100 930,84 1000,89 L1000,112 L0,112 Z"/>
+    </path>
+    <path fill="#9EDBD9" fill-opacity="0.16">
+      <animate attributeName="d" dur="12.5s" repeatCount="indefinite"
+        values="M0,96 C260,86 520,106 780,94 C900,88 955,98 1000,95 L1000,112 L0,112 Z;
+                M0,93 C250,104 510,86 760,98 C890,104 950,92 1000,96 L1000,112 L0,112 Z;
+                M0,96 C260,86 520,106 780,94 C900,88 955,98 1000,95 L1000,112 L0,112 Z"/>
+    </path>
+
+    <!-- Original Small SK Logo -->
+    <g transform="translate(26, 18) scale(0.42)">
+      <rect x="3" y="3" width="94" height="94" rx="24" fill="url(#fSkBg)"/>
+      <rect x="3.75" y="3.75" width="92.5" height="92.5" rx="23.25" fill="none" stroke="url(#fSkAcc)" stroke-opacity="0.55" stroke-width="1.8"/>
+      <path d="M44 35.5C44 31 39.5 28 33 28C26 28 21.5 31.5 21.5 37C21.5 43 26.5 45.5 33.5 47.5C40.5 49.5 45 52.5 45 59C45 66 39.5 70 32 70C25.5 70 21 66.8 20.5 62" fill="none" stroke="#FFF1B8" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M57 28V70" fill="none" stroke="#FFF1B8" stroke-width="8.5" stroke-linecap="round"/>
+      <path d="M78.5 29.5L59.5 49L79 70" fill="none" stroke="url(#fSkAcc)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
 
-    <text x="84" y="39" class="f-main">Designed &amp; Engineered by Subham Kumar Mallick</text>
-    <text x="84" y="59" class="f-brand">CODE MASTER SK</text>
+    <text x="82" y="37" class="f-main">Designed &amp; Engineered by Subham Kumar Mallick</text>
+    <text x="82" y="56" class="f-brand">CODE MASTER SK</text>
 
-    <!-- Subtle Animated Signal & Website Label -->
-    <circle cx="814" cy="42" r="3.5" fill="#818CF8">
-      <animate attributeName="opacity" values="1;0.3;1" dur="3.4s" repeatCount="indefinite"/>
-    </circle>
-    <text x="828" y="46" class="f-url">sk-mallick.site</text>
+    <text x="974" y="45" text-anchor="end" class="f-ts">Last synchronized: 29 Nov 2026 · 22:14 UTC</text>
 
-    <rect x="1" y="1" width="998" height="82" rx="13" fill="none" stroke="#334155" stroke-width="1.2"/>
+    <rect x="0.5" y="0.5" width="999" height="111" rx="13.5" fill="none" stroke="#262930" stroke-width="0.9"/>
   </g>
 </svg>

@@ -1,119 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 184" width="1000" height="184" role="img" aria-label="Engineering Lifecycle: Plan, Design, Develop, Integrate, Test, Deploy">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 162" width="1000" height="162" role="img" aria-label="Engineering Lifecycle: Plan, Design, Develop, Integrate, Test, Deploy">
   <defs>
-    <linearGradient id="wfGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="100%" stop-color="#4F46E5"/>
-    </linearGradient>
-    <clipPath id="wfClip">
-      <rect width="1000" height="184" rx="14"/>
-    </clipPath>
+    <clipPath id="wfClip"><rect width="1000" height="162" rx="14"/></clipPath>
   </defs>
-
   <style>
-    .hdr { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; font-weight: 700; fill: #475569; letter-spacing: 1.4px; }
-    .step-num { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #0369A1; }
-    .step-title { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 13.5px; font-weight: 700; fill: #0F172A; letter-spacing: 0.4px; }
-    .step-sub { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 11px; fill: #475569; }
-    @keyframes stageActive {
-      0%, 100% { opacity: 0.84; }
-      14%, 24% { opacity: 1; }
-    }
-    .node-box { transition: stroke 0.3s ease; }
-    .node-0 { animation: stageActive 8s ease-in-out 0.0s infinite; }
-    .node-1 { animation: stageActive 8s ease-in-out 1.25s infinite; }
-    .node-2 { animation: stageActive 8s ease-in-out 2.5s infinite; }
-    .node-3 { animation: stageActive 8s ease-in-out 3.75s infinite; }
-    .node-4 { animation: stageActive 8s ease-in-out 5.0s infinite; }
-    .node-5 { animation: stageActive 8s ease-in-out 6.25s infinite; }
-    .node-0 .node-box { animation: borderLit 8s ease-in-out 0.0s infinite; }
-    .node-1 .node-box { animation: borderLit 8s ease-in-out 1.25s infinite; }
-    .node-2 .node-box { animation: borderLit 8s ease-in-out 2.5s infinite; }
-    .node-3 .node-box { animation: borderLit 8s ease-in-out 3.75s infinite; }
-    .node-4 .node-box { animation: borderLit 8s ease-in-out 5.0s infinite; }
-    .node-5 .node-box { animation: borderLit 8s ease-in-out 6.25s infinite; }
-    @keyframes borderLit {
-      0%, 100% { stroke: #CBD5E1; }
-      12%, 22% { stroke: #4F46E5; }
-    }
+    .hdr { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; font-weight: 600; fill: #6E685C; letter-spacing: 1.3px; }
+    .step-num { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; }
+    .step-title { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 13px; font-weight: 700; fill: #191919; letter-spacing: 0.3px; }
+    .step-sub { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10.5px; fill: #6E685C; }
+    .node-0 .node-box { animation: lit-0 8.4s ease-in-out 0.0s infinite; }
+    @keyframes lit-0 { 0%, 100% { stroke: #E8E3D9; } 10%, 20% { stroke: #2563EB; } }
+    .node-1 .node-box { animation: lit-1 8.4s ease-in-out 1.3s infinite; }
+    @keyframes lit-1 { 0%, 100% { stroke: #E8E3D9; } 10%, 20% { stroke: #6D28D9; } }
+    .node-2 .node-box { animation: lit-2 8.4s ease-in-out 2.6s infinite; }
+    @keyframes lit-2 { 0%, 100% { stroke: #E8E3D9; } 10%, 20% { stroke: #A94700; } }
+    .node-3 .node-box { animation: lit-3 8.4s ease-in-out 3.9s infinite; }
+    @keyframes lit-3 { 0%, 100% { stroke: #E8E3D9; } 10%, 20% { stroke: #0F766E; } }
+    .node-4 .node-box { animation: lit-4 8.4s ease-in-out 5.2s infinite; }
+    @keyframes lit-4 { 0%, 100% { stroke: #E8E3D9; } 10%, 20% { stroke: #C2410C; } }
+    .node-5 .node-box { animation: lit-5 8.4s ease-in-out 6.5s infinite; }
+    @keyframes lit-5 { 0%, 100% { stroke: #E8E3D9; } 10%, 20% { stroke: #047857; } }
     @media (prefers-reduced-motion: reduce) {
-      .node-0, .node-1, .node-2, .node-3, .node-4, .node-5,
-      .node-0 .node-box, .node-1 .node-box, .node-2 .node-box,
-      .node-3 .node-box, .node-4 .node-box, .node-5 .node-box {
-        animation: none !important; opacity: 1 !important;
-      }
+      .node-box { animation: none !important; }
     }
   </style>
 
   <g clip-path="url(#wfClip)">
-    <rect width="1000" height="184" fill="#F8FAFC"/>
-    <text x="32" y="30" class="hdr">ENGINEERING LIFECYCLE  //  PLAN → DESIGN → DEVELOP → INTEGRATE → TEST → DEPLOY</text>
-    <rect x="850" y="21" width="118" height="3" rx="1.5" fill="url(#wfGrad)"/>
-
-    <line x1="168" y1="106" x2="192" y2="106" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="4 4"/>
-    <circle r="3" fill="#4F46E5"><animateMotion dur="1.25s" begin="0.0s" repeatCount="indefinite" path="M 168 106 L 192 106"/></circle>
-    <line x1="328" y1="106" x2="352" y2="106" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="4 4"/>
-    <circle r="3" fill="#4F46E5"><animateMotion dur="1.25s" begin="1.25s" repeatCount="indefinite" path="M 328 106 L 352 106"/></circle>
-    <line x1="488" y1="106" x2="512" y2="106" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="4 4"/>
-    <circle r="3" fill="#4F46E5"><animateMotion dur="1.25s" begin="2.5s" repeatCount="indefinite" path="M 488 106 L 512 106"/></circle>
-    <line x1="648" y1="106" x2="672" y2="106" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="4 4"/>
-    <circle r="3" fill="#4F46E5"><animateMotion dur="1.25s" begin="3.75s" repeatCount="indefinite" path="M 648 106 L 672 106"/></circle>
-    <line x1="808" y1="106" x2="832" y2="106" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="4 4"/>
-    <circle r="3" fill="#4F46E5"><animateMotion dur="1.25s" begin="5.0s" repeatCount="indefinite" path="M 808 106 L 832 106"/></circle>
+    <rect width="1000" height="162" fill="#FFFDF7"/>
+    <text x="24" y="25" class="hdr">ENGINEERING LIFECYCLE  ·  PLAN → DESIGN → DEVELOP → INTEGRATE → TEST → DEPLOY</text>
+    <line x1="166" y1="91" x2="186" y2="91" stroke="#E8E3D9" stroke-width="1.3" stroke-dasharray="3 3"/>
+    <circle r="2.8" fill="#2563EB"><animateMotion dur="1.3s" begin="0.0s" repeatCount="indefinite" path="M 166 91 L 186 91"/></circle>
+    <line x1="328" y1="91" x2="348" y2="91" stroke="#E8E3D9" stroke-width="1.3" stroke-dasharray="3 3"/>
+    <circle r="2.8" fill="#6D28D9"><animateMotion dur="1.3s" begin="1.3s" repeatCount="indefinite" path="M 328 91 L 348 91"/></circle>
+    <line x1="490" y1="91" x2="510" y2="91" stroke="#E8E3D9" stroke-width="1.3" stroke-dasharray="3 3"/>
+    <circle r="2.8" fill="#A94700"><animateMotion dur="1.3s" begin="2.6s" repeatCount="indefinite" path="M 490 91 L 510 91"/></circle>
+    <line x1="652" y1="91" x2="672" y2="91" stroke="#E8E3D9" stroke-width="1.3" stroke-dasharray="3 3"/>
+    <circle r="2.8" fill="#0F766E"><animateMotion dur="1.3s" begin="3.9s" repeatCount="indefinite" path="M 652 91 L 672 91"/></circle>
+    <line x1="814" y1="91" x2="834" y2="91" stroke="#E8E3D9" stroke-width="1.3" stroke-dasharray="3 3"/>
+    <circle r="2.8" fill="#C2410C"><animateMotion dur="1.3s" begin="5.2s" repeatCount="indefinite" path="M 814 91 L 834 91"/></circle>
     <g class="node-0">
-      <rect x="32" y="54" width="136" height="104" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" class="node-box"/>
-      <text x="46" y="76" class="step-num">01</text>
-      <g transform="translate(130, 64) scale(0.85)" fill="none" stroke="#0369A1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="24" y="42" width="142" height="98" rx="12" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="0.9" class="node-box"/>
+      <rect x="36" y="42" width="36" height="2" rx="1" fill="#2563EB" fill-opacity="0.85"/>
+      <rect x="36" y="56" width="28" height="28" rx="8" fill="#EEF5FF" fill-opacity="1"/>
+      <g transform="translate(40, 60) scale(0.82)" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
         <path d="M7 4h10M7 9h10M7 14h6"/>
       </g>
-      <text x="46" y="114" class="step-title">PLAN</text>
-      <text x="46" y="134" class="step-sub">Scope &amp; specs</text>
+      <text x="136" y="73" class="step-num" fill="#2563EB">01</text>
+      <text x="36" y="106" class="step-title">PLAN</text>
+      <text x="36" y="124" class="step-sub">Scope &amp; specs</text>
     </g>
     <g class="node-1">
-      <rect x="192" y="54" width="136" height="104" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" class="node-box"/>
-      <text x="206" y="76" class="step-num">02</text>
-      <g transform="translate(290, 64) scale(0.85)" fill="none" stroke="#0369A1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="186" y="42" width="142" height="98" rx="12" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="0.9" class="node-box"/>
+      <rect x="198" y="42" width="36" height="2" rx="1" fill="#6D28D9" fill-opacity="0.85"/>
+      <rect x="198" y="56" width="28" height="28" rx="8" fill="#F3EEFF" fill-opacity="1"/>
+      <g transform="translate(202, 60) scale(0.82)" fill="none" stroke="#6D28D9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
         <path d="M4 6h16v10H4zM9 6v10"/>
       </g>
-      <text x="206" y="114" class="step-title">DESIGN</text>
-      <text x="206" y="134" class="step-sub">UI &amp; schemas</text>
+      <text x="298" y="73" class="step-num" fill="#6D28D9">02</text>
+      <text x="198" y="106" class="step-title">DESIGN</text>
+      <text x="198" y="124" class="step-sub">UI &amp; schemas</text>
     </g>
     <g class="node-2">
-      <rect x="352" y="54" width="136" height="104" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" class="node-box"/>
-      <text x="366" y="76" class="step-num">03</text>
-      <g transform="translate(450, 64) scale(0.85)" fill="none" stroke="#0369A1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="348" y="42" width="142" height="98" rx="12" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="0.9" class="node-box"/>
+      <rect x="360" y="42" width="36" height="2" rx="1" fill="#A94700" fill-opacity="0.85"/>
+      <rect x="360" y="56" width="28" height="28" rx="8" fill="#FFF4D6" fill-opacity="1"/>
+      <g transform="translate(364, 60) scale(0.82)" fill="none" stroke="#A94700" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
         <path d="M8 7l-4 5 4 5M16 7l4 5-4 5M13 5l-2 14"/>
       </g>
-      <text x="366" y="114" class="step-title">DEVELOP</text>
-      <text x="366" y="134" class="step-sub">Clean modules</text>
+      <text x="460" y="73" class="step-num" fill="#A94700">03</text>
+      <text x="360" y="106" class="step-title">DEVELOP</text>
+      <text x="360" y="124" class="step-sub">Clean modules</text>
     </g>
     <g class="node-3">
-      <rect x="512" y="54" width="136" height="104" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" class="node-box"/>
-      <text x="526" y="76" class="step-num">04</text>
-      <g transform="translate(610, 64) scale(0.85)" fill="none" stroke="#0369A1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="510" y="42" width="142" height="98" rx="12" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="0.9" class="node-box"/>
+      <rect x="522" y="42" width="36" height="2" rx="1" fill="#0F766E" fill-opacity="0.85"/>
+      <rect x="522" y="56" width="28" height="28" rx="8" fill="#ECFAF9" fill-opacity="1"/>
+      <g transform="translate(526, 60) scale(0.82)" fill="none" stroke="#0F766E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
         <path d="M6 12h12M12 6v12M8 8l8 8"/>
       </g>
-      <text x="526" y="114" class="step-title">INTEGRATE</text>
-      <text x="526" y="134" class="step-sub">APIs &amp; auth</text>
+      <text x="622" y="73" class="step-num" fill="#0F766E">04</text>
+      <text x="522" y="106" class="step-title">INTEGRATE</text>
+      <text x="522" y="124" class="step-sub">APIs &amp; auth</text>
     </g>
     <g class="node-4">
-      <rect x="672" y="54" width="136" height="104" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" class="node-box"/>
-      <text x="686" y="76" class="step-num">05</text>
-      <g transform="translate(770, 64) scale(0.85)" fill="none" stroke="#0369A1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="672" y="42" width="142" height="98" rx="12" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="0.9" class="node-box"/>
+      <rect x="684" y="42" width="36" height="2" rx="1" fill="#C2410C" fill-opacity="0.85"/>
+      <rect x="684" y="56" width="28" height="28" rx="8" fill="#FFF2E8" fill-opacity="1"/>
+      <g transform="translate(688, 60) scale(0.82)" fill="none" stroke="#C2410C" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
         <path d="M5 12l4 4L19 6"/>
       </g>
-      <text x="686" y="114" class="step-title">TEST</text>
-      <text x="686" y="134" class="step-sub">Verify &amp; guard</text>
+      <text x="784" y="73" class="step-num" fill="#C2410C">05</text>
+      <text x="684" y="106" class="step-title">TEST</text>
+      <text x="684" y="124" class="step-sub">Verify &amp; guard</text>
     </g>
     <g class="node-5">
-      <rect x="832" y="54" width="136" height="104" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" class="node-box"/>
-      <text x="846" y="76" class="step-num">06</text>
-      <g transform="translate(930, 64) scale(0.85)" fill="none" stroke="#0369A1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="834" y="42" width="142" height="98" rx="12" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="0.9" class="node-box"/>
+      <rect x="846" y="42" width="36" height="2" rx="1" fill="#047857" fill-opacity="0.85"/>
+      <rect x="846" y="56" width="28" height="28" rx="8" fill="#ECF9F2" fill-opacity="1"/>
+      <g transform="translate(850, 60) scale(0.82)" fill="none" stroke="#047857" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
         <path d="M12 4l6 8h-4v8h-4v-8H6z"/>
       </g>
-      <text x="846" y="114" class="step-title">DEPLOY</text>
-      <text x="846" y="134" class="step-sub">CI/CD &amp; ship</text>
+      <text x="946" y="73" class="step-num" fill="#047857">06</text>
+      <text x="846" y="106" class="step-title">DEPLOY</text>
+      <text x="846" y="124" class="step-sub">CI/CD &amp; ship</text>
     </g>
-
-    <rect x="1" y="1" width="998" height="182" rx="13" fill="none" stroke="#93C5FD" stroke-width="1.2"/>
+    <rect x="0.5" y="0.5" width="999" height="161" rx="13.5" fill="none" stroke="#E8E3D9" stroke-width="0.9"/>
   </g>
 </svg>

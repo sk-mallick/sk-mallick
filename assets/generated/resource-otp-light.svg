@@ -1,39 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 154" width="1000" height="154" role="img" aria-label="Free OTP Gateway — Self-hosted Android SMS and OTP API Gateway">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 198" width="1000" height="198" role="img" aria-label="Free OTP Gateway — Developer Laptop to API to Android Gateway to SMS">
   <defs>
-    <clipPath id="otpClip"><rect width="1000" height="154" rx="14"/></clipPath>
+    <linearGradient id="otpGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.6"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="otpGlow" cx="14%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="otpClip"><rect width="1000" height="198" rx="14"/></clipPath>
   </defs>
   <style>
-    .badge { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; fill: #0369A1; letter-spacing: 1px; }
-    .title { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 18px; font-weight: 700; fill: #0F172A; }
-    .desc { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12.5px; fill: #475569; }
-    .nt { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 13px; font-weight: 700; fill: #0F172A; }
-    .ns { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; fill: #475569; }
+    .tag { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; fill: #2563EB; letter-spacing: 1px; }
+    .title { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 19px; font-weight: 700; fill: #191919; }
+    .desc { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12.5px; fill: #6E685C; }
+    .lbl { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9.5px; font-weight: 600; fill: #6E685C; }
+    .api-pulse { transform-origin: 486px 122px; animation: apiBeat 3.6s ease-in-out infinite; }
+    @keyframes apiBeat {
+      0%, 100% { stroke-opacity: 0.4; }
+      45%, 55% { stroke-opacity: 1; }
+    }
+    .go-arr { animation: arrMove 2s ease-in-out infinite; }
+    @keyframes arrMove { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(3.5px); } }
+    @media (prefers-reduced-motion: reduce) { .api-pulse, .go-arr { animation: none !important; } }
   </style>
+
   <g clip-path="url(#otpClip)">
-    <rect width="1000" height="154" fill="#FFFFFF"/>
-    <text x="36" y="30" class="badge">FEATURED OPEN-SOURCE RESOURCE  ·  KOTLIN  ·  DEV &amp; TESTING (CARRIER LIMITS APPLY)</text>
-    <text x="36" y="54" class="title">Free OTP Gateway</text>
-    <text x="216" y="54" class="desc">— Self-hosted Android SMS &amp; OTP API gateway for local development and testing.</text>
+    <rect width="1000" height="198" fill="#FFFFFF"/>
+    <rect width="1000" height="198" fill="url(#otpGlow)"/>
+    <rect width="1000" height="198" fill="url(#otpGlass)"/>
 
-    <rect x="36" y="72" width="196" height="58" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="52" y="97" class="nt">Dev App</text>
-    <text x="52" y="116" class="ns">POST /send-otp</text>
-    <line x1="232" y1="101" x2="280" y2="101" stroke="#4F46E5" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
-    <circle r="3.2" fill="#0284C7"><animateMotion dur="2.2s" begin="0.00s" repeatCount="indefinite" path="M 232 101 L 280 101"/></circle>
-    <rect x="280" y="72" width="196" height="58" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="296" y="97" class="nt">HTTP API</text>
-    <text x="296" y="116" class="ns">Local Auth Key</text>
-    <line x1="476" y1="101" x2="524" y2="101" stroke="#4F46E5" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
-    <circle r="3.2" fill="#0284C7"><animateMotion dur="2.2s" begin="0.55s" repeatCount="indefinite" path="M 476 101 L 524 101"/></circle>
-    <rect x="524" y="72" width="196" height="58" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="540" y="97" class="nt">Android Gateway</text>
-    <text x="540" y="116" class="ns">Kotlin Service</text>
-    <line x1="720" y1="101" x2="768" y2="101" stroke="#4F46E5" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
-    <circle r="3.2" fill="#0284C7"><animateMotion dur="2.2s" begin="1.10s" repeatCount="indefinite" path="M 720 101 L 768 101"/></circle>
-    <rect x="768" y="72" width="196" height="58" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="784" y="97" class="nt">SMS Delivery</text>
-    <text x="784" y="116" class="ns">Dev &amp; Testing</text>
+    <!-- Header Row -->
+    <text x="28" y="28" class="tag">OPEN-SOURCE RESOURCE  ·  KOTLIN  ·  DEV &amp; TESTING (CARRIER LIMITS APPLY)</text>
+    <text x="28" y="52" class="title">Free OTP Gateway</text>
+    <text x="218" y="52" class="desc">Self-hosted Android SMS &amp; OTP API gateway</text>
 
-    <rect x="1" y="1" width="998" height="152" rx="13" fill="none" stroke="#93C5FD" stroke-width="1.3"/>
+    <!-- Open Repo Pill -->
+    <rect x="854" y="24" width="118" height="30" rx="15" fill="#FFFBF0" stroke="#DDD5C7" stroke-width="0.9"/>
+    <text x="904" y="43" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#191919">REPO</text>
+    <g class="go-arr">
+      <path d="M 942 35 L 949 39 L 942 43" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- 1. Detailed Mini Laptop (Left) -->
+    <rect x="34" y="74" width="214" height="96" rx="8" fill="#363B47" stroke="#DDD5C7" stroke-width="0.9"/>
+    <circle cx="141" cy="79" r="1.6" fill="#6B7280"/>
+    <rect x="40" y="83" width="202" height="81" rx="4" fill="#161922"/>
+    <rect x="40" y="83" width="202" height="14" rx="4" fill="#181C24"/>
+    <circle cx="49" cy="90" r="2.2" fill="#F87171"/>
+    <circle cx="57" cy="90" r="2.2" fill="#FBBF24"/>
+    <circle cx="65" cy="90" r="2.2" fill="#34D399"/>
+    <text x="141" y="92.5" text-anchor="middle" font-family="Consolas, monospace" font-size="7.5" fill="#9CA3AF">dev-app — request</text>
+    <text x="48" y="112" font-family="Consolas, monospace" font-size="8.5" fill="#A9C9FF">POST /api/send</text>
+    <text x="48" y="126" font-family="Consolas, monospace" font-size="8" fill="#D1D5DB">Content-Type: json</text>
+    <text x="48" y="142" font-family="Consolas, monospace" font-size="8.5" fill="#A7DFC2">Response: 200 OK</text>
+    <path d="M 24 171 L 258 171 L 264 179 L 18 179 Z" fill="#363B47" stroke="#DDD5C7" stroke-width="0.8"/>
+    <rect x="122" y="173" width="38" height="2.5" rx="1.25" fill="#4B5563"/>
+
+    <!-- Connector 1: Laptop -> API -->
+    <line x1="254" y1="122" x2="410" y2="122" stroke="#2563EB" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle r="3.2" fill="#2563EB">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M 254 122 L 410 122"/>
+    </circle>
+
+    <!-- 2. API Gateway Node (Center) -->
+    <rect x="410" y="92" width="152" height="60" rx="12" fill="#FFFBF0" stroke="#0F766E" stroke-width="1.2" class="api-pulse"/>
+    <text x="486" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#191919">Local HTTP API</text>
+    <text x="486" y="135" text-anchor="middle" class="lbl">JSON · Token Auth</text>
+
+    <!-- Connector 2: API -> Android Phone -->
+    <line x1="562" y1="122" x2="664" y2="122" stroke="#0F766E" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle r="3.2" fill="#0F766E">
+      <animateMotion dur="3.6s" begin="1.1s" repeatCount="indefinite" path="M 562 122 L 664 122"/>
+    </circle>
+
+    <!-- 3. Detailed Android Phone -->
+    <rect x="748" y="92" width="2" height="14" rx="1" fill="#6B7280"/>
+    <rect x="748" y="110" width="2" height="20" rx="1" fill="#6B7280"/>
+    <rect x="664" y="68" width="84" height="114" rx="14" fill="#363B47" stroke="#047857" stroke-opacity="0.6" stroke-width="1.1"/>
+    <rect x="669" y="74" width="74" height="102" rx="10" fill="#161922"/>
+    <circle cx="706" cy="79" r="2" fill="#232834"/>
+    <text x="706" y="96" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" font-weight="700" fill="#F3F4F6">Android</text>
+    <text x="706" y="107" text-anchor="middle" font-family="Consolas, monospace" font-size="7" fill="#A9C9FF">Gateway</text>
+    <rect x="676" y="116" width="60" height="22" rx="5" fill="#15221D" stroke="#A7DFC2" stroke-opacity="0.4" stroke-width="0.8"/>
+    <text x="706" y="130" text-anchor="middle" font-family="Consolas, monospace" font-size="7.5" fill="#A7DFC2">✓ Sent</text>
+    <rect x="692" y="168" width="28" height="2.5" rx="1.25" fill="#4B5563"/>
+
+    <!-- Connector 3: Android -> SMS Delivery -->
+    <line x1="752" y1="122" x2="824" y2="122" stroke="#047857" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle r="3.2" fill="#047857">
+      <animateMotion dur="3.6s" begin="2.2s" repeatCount="indefinite" path="M 752 122 L 824 122"/>
+    </circle>
+
+    <!-- 4. SMS Delivery Node -->
+    <rect x="824" y="92" width="146" height="60" rx="12" fill="#FFFBF0" stroke="#DDD5C7" stroke-width="1"/>
+    <text x="897" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#191919">SMS Delivery</text>
+    <text x="897" y="135" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#047857">Dev &amp; Test Ready</text>
+
+    <rect x="0.5" y="0.5" width="999" height="197" rx="13.5" fill="none" stroke="#DDD5C7" stroke-width="0.9"/>
   </g>
 </svg>

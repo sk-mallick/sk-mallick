@@ -1,65 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 116" width="1000" height="116" role="img" aria-label="EnglishJibi Student Portal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 486 112" width="486" height="112" role="img" aria-label="EnglishJibi Student Portal">
   <defs>
-    <linearGradient id="accentBar" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="100%" stop-color="#4F46E5"/>
+    <linearGradient id="pGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="cClip"><rect width="1000" height="116" rx="14"/></clipPath>
+    <clipPath id="pcClip"><rect width="486" height="112" rx="13"/></clipPath>
   </defs>
   <style>
-    .title { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 20px; font-weight: 700; fill: #0F172A; }
-    .desc { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 13.5px; fill: #475569; }
-    .tab-txt { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.8px; }
-    .cta-txt { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0F172A; letter-spacing: 0.8px; }
-    .icon-pulse { transform-origin: 54px 58px; animation: icoBob 3.6s ease-in-out infinite; }
-    @keyframes icoBob {
-      0%, 100% { transform: translateY(0px) scale(1); }
-      50%      { transform: translateY(-2.5px) scale(1.05); }
-    }
-    .ring-glow { animation: rGlow 3.6s ease-in-out infinite; }
-    @keyframes rGlow {
-      0%, 100% { stroke-opacity: 0.4; }
-      50%      { stroke-opacity: 1; }
-    }
-    .go-arrow { animation: arrowSlide 1.8s ease-in-out infinite; }
-    @keyframes arrowSlide {
-      0%, 100% { transform: translateX(0px); }
-      50%      { transform: translateX(4px); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .icon-pulse, .ring-glow, .go-arrow { animation: none !important; }
-    }
+    .tag { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9.5px; font-weight: 700; fill: #6D28D9; letter-spacing: 0.8px; }
+    .title { font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif; font-size: 17px; font-weight: 700; fill: #191919; }
+    .desc { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12.5px; fill: #6E685C; }
+    .ico-bob { transform-origin: 42px 56px; animation: bob 4.2s ease-in-out infinite; }
+    @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2px); } }
+    .arr { animation: aNudge 2.4s ease-in-out infinite; }
+    @keyframes aNudge { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(2.5px, -2px); } }
+    @media (prefers-reduced-motion: reduce) { .ico-bob, .arr { animation: none !important; } }
   </style>
 
-  <g clip-path="url(#cClip)">
-    <rect width="1000" height="116" fill="#FFFFFF"/>
-    <rect x="0" y="0" width="4.5" height="116" fill="url(#accentBar)"/>
+  <g clip-path="url(#pcClip)">
+    <rect width="486" height="112" fill="#FFFFFF"/>
+    <rect width="486" height="112" fill="url(#pGlass)"/>
 
-    <!-- Animated Icon Container -->
-    <rect x="24" y="28" width="60" height="60" rx="14" fill="#F1F5F9" stroke="#0284C7" stroke-width="1.4" class="ring-glow"/>
-    <g class="icon-pulse">
-      <g transform="translate(38, 42) scale(1.33)" fill="none" stroke="#0284C7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M2 10l10-5 10 5-10 5-10-5zM6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/>
+    <!-- Thin Pastel Top Accent Hairline -->
+    <rect x="18" y="0" width="84" height="2.2" rx="1.1" fill="#6D28D9" fill-opacity="0.85"/>
+
+    <!-- Soft Pastel Icon Container -->
+    <rect x="18" y="28" width="48" height="48" rx="12" fill="#F3EEFF" fill-opacity="1"/>
+    <g class="ico-bob">
+      <g transform="translate(30, 40)" fill="none" stroke="#6D28D9" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2zM9 7h7M9 11h5"/>
       </g>
     </g>
 
-    <!-- SVG Category Tabs -->
-    <rect x="104" y="22" width="72" height="22" rx="11" fill="#0284C7" fill-opacity="0.12" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="140.0" y="36.5" text-anchor="middle" class="tab-txt" fill="#0284C7">EDTECH</text>
-    <rect x="186" y="22" width="96" height="22" rx="11" fill="#0284C7" fill-opacity="0.12" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="234.0" y="36.5" text-anchor="middle" class="tab-txt" fill="#0284C7">FULL STACK</text>
+    <!-- Project Metadata -->
+    <text x="80" y="34" class="tag">EDTECH · FULL STACK</text>
+    <text x="80" y="59" class="title">EnglishJibi Student Portal</text>
+    <text x="80" y="83" class="desc">Interactive learning, practice &amp; student assessment.</text>
 
-    <!-- Title & Description -->
-    <text x="104" y="72" class="title">EnglishJibi Student Portal</text>
-    <text x="104" y="96" class="desc">Interactive learning, practice and student assessment platform.</text>
-
-    <!-- Animated Go / Launch Pill -->
-    <rect x="832" y="39" width="142" height="38" rx="19" fill="#F1F5F9" stroke="#0284C7" stroke-width="1.3" class="ring-glow"/>
-    <text x="892" y="62" text-anchor="middle" class="cta-txt">LIVE DEMO</text>
-    <g class="go-arrow">
-      <path d="M 946 53 L 954 58 L 946 63" fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Minimal External Link Arrow -->
+    <g class="arr" transform="translate(450, 24)" fill="none" stroke="#6D28D9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 4 12 L 12 4 M 6 4 L 12 4 L 12 10"/>
     </g>
 
-    <rect x="1" y="1" width="998" height="114" rx="13" fill="none" stroke="#CBD5E1" stroke-width="1.3"/>
+    <rect x="0.5" y="0.5" width="485" height="111" rx="12.5" fill="none" stroke="#E8E3D9" stroke-width="0.9"/>
   </g>
 </svg>
