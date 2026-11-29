@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" width="1000" height="24" role="presentation">
+  <defs>
+    <linearGradient id="div-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#059669" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="12" x2="1000" y2="12" stroke="url(#div-grad)" stroke-width="1.5"/>
+  <rect x="-140" y="10.5" width="140" height="3" rx="1.5" fill="url(#beam)">
+    <animate attributeName="x" from="-140" to="1000" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="500" cy="12" r="4" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+</svg>
