@@ -170,9 +170,9 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,py,cpp,html,css,scss,react,nextjs,express,nodejs,git,githubactions,vscode,figma,linux,windows&perline=8&theme=dark">
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,py,cpp,html,css,scss,react,nextjs,express,nodejs,git,githubactions,vscode,figma,linux,windows&perline=8&theme=light">
-      <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=js,py,cpp,html,css,scss,react,nextjs,express,nodejs,git,githubactions,vscode,figma,linux,windows&perline=8&theme=dark" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cpy%2Ccpp%2Chtml%2Ccss%2Cscss%2Creact%2Cnextjs%2Cexpress%2Cnodejs%2Cgit%2Cgithubactions%2Cvscode%2Cfigma%2Clinux%2Cwindows&amp;perline=8&amp;theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cpy%2Ccpp%2Chtml%2Ccss%2Cscss%2Creact%2Cnextjs%2Cexpress%2Cnodejs%2Cgit%2Cgithubactions%2Cvscode%2Cfigma%2Clinux%2Cwindows&amp;perline=8&amp;theme=light">
+      <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=js,py,cpp,html,css,scss,react,nextjs,express,nodejs,git,githubactions,vscode,figma,linux,windows&amp;perline=8&amp;theme=dark" />
     </picture>
   </a>
 </p>
