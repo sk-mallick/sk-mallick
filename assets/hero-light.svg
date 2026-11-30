@@ -52,16 +52,96 @@
       fill: #1e293b;
       opacity: 0;
     }
-    .r1 { animation: cycle 12s infinite 0s; }
-    .r2 { animation: cycle 12s infinite 3s; }
-    .r3 { animation: cycle 12s infinite 6s; }
-    .r4 { animation: cycle 12s infinite 9s; }
+
+    /* === STAGE 1 -> 3: Logo appears centered, holds, then glides to the right === */
+    .logo-stage {
+      animation: logoFlow 2.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes logoFlow {
+      0%   { opacity: 0; transform: translate(-330px, -28px); }
+      14%  { opacity: 1; transform: translate(-330px, -28px); }
+      60%  { opacity: 1; transform: translate(-330px, -28px); }
+      100% { opacity: 1; transform: translate(0px, 0px); }
+    }
+    .logo-pop {
+      transform-origin: 830px 120px;
+      animation: popIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes popIn {
+      0%   { transform: scale(0.45); opacity: 0; }
+      65%  { transform: scale(1.1);  opacity: 1; }
+      100% { transform: scale(1);    opacity: 1; }
+    }
+
+    /* === STAGE 2 -> 3: Title appears centered under logo, then glides to the left === */
+    .title-stage {
+      animation: titleFlow 2.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes titleFlow {
+      0%   { opacity: 0; transform: translate(252px, 70px); }
+      28%  { opacity: 0; transform: translate(252px, 70px); }
+      46%  { opacity: 1; transform: translate(252px, 58px); }
+      60%  { opacity: 1; transform: translate(252px, 58px); }
+      100% { opacity: 1; transform: translate(0px, 0px); }
+    }
+
+    /* === STAGE 4: Rings expand around right-side logo === */
+    .rings-reveal {
+      transform-origin: 830px 120px;
+      opacity: 0;
+      animation: ringsIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) 2.55s forwards;
+    }
+    @keyframes ringsIn {
+      0%   { opacity: 0; transform: scale(0.45); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    /* === STAGE 4: Left-side elements and accent bar reveal after split === */
+    .accent-reveal {
+      transform-origin: 38px 120px;
+      opacity: 0;
+      animation: barGrow 0.65s cubic-bezier(0.22, 1, 0.36, 1) 2.6s forwards;
+    }
+    @keyframes barGrow {
+      0%   { opacity: 0; transform: scaleX(0); }
+      100% { opacity: 1; transform: scaleX(1); }
+    }
+    .left-pill {
+      opacity: 0;
+      animation: slideUpIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 2.7s forwards;
+    }
+    .left-term {
+      opacity: 0;
+      animation: slideUpIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 2.9s forwards;
+    }
+    .left-handle {
+      opacity: 0;
+      animation: slideUpIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 3.1s forwards;
+    }
+    .circuits-reveal {
+      opacity: 0;
+      animation: fadeOnly 0.8s ease-out 2.85s forwards;
+    }
+    @keyframes slideUpIn {
+      0%   { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes fadeOnly {
+      0%   { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    /* === CONTINUOUS AMBIENT ANIMATIONS === */
+    .r1 { animation: cycle 12s infinite 3.1s; }
+    .r2 { animation: cycle 12s infinite 6.1s; }
+    .r3 { animation: cycle 12s infinite 9.1s; }
+    .r4 { animation: cycle 12s infinite 12.1s; }
 
     @keyframes cycle {
-      0% { opacity: 0; transform: translateY(6px); }
-      5% { opacity: 1; transform: translateY(0px); }
-      20% { opacity: 1; transform: translateY(0px); }
-      25% { opacity: 0; transform: translateY(-6px); }
+      0%   { opacity: 0; transform: translateY(6px); }
+      5%   { opacity: 1; transform: translateY(0px); }
+      20%  { opacity: 1; transform: translateY(0px); }
+      25%  { opacity: 0; transform: translateY(-6px); }
       100% { opacity: 0; }
     }
     .cursor {
@@ -73,10 +153,10 @@
     }
     .pulse-ring {
       transform-origin: 54px 44px;
-      animation: pulse 2.2s ease-out infinite;
+      animation: pulse 2.2s ease-out infinite 3s;
     }
     @keyframes pulse {
-      0% { transform: scale(1); opacity: 0.7; }
+      0%   { transform: scale(1); opacity: 0.7; }
       100% { transform: scale(2.8); opacity: 0; }
     }
     .spin-slow {
@@ -89,85 +169,111 @@
     }
     @keyframes spin {
       from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
+      to   { transform: rotate(360deg); }
     }
     @keyframes spinRev {
       from { transform: rotate(360deg); }
-      to { transform: rotate(0deg); }
+      to   { transform: rotate(0deg); }
     }
     .scan {
       animation: scanMove 6s linear infinite;
     }
     @keyframes scanMove {
-      0% { transform: translateX(-1000px); }
+      0%   { transform: translateX(-1000px); }
       100% { transform: translateX(1000px); }
     }
     .float-node {
-      animation: floatY 4s ease-in-out infinite;
+      animation: floatY 4s ease-in-out infinite 3.2s;
     }
     @keyframes floatY {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-5px); }
+      50%      { transform: translateY(-5px); }
     }
   </style>
 
   <g clip-path="url(#card-clip)">
+    <!-- Background -->
     <rect width="1000" height="240" fill="url(#bg-grad)"/>
     <rect width="1000" height="240" fill="url(#grid)" opacity="0.55"/>
 
+    <!-- Ambient Glows -->
     <circle cx="180" cy="40" r="190" fill="url(#orb-1)"/>
     <circle cx="830" cy="120" r="180" fill="url(#orb-2)"/>
 
+    <!-- Animated horizontal scan line -->
     <rect x="0" y="0" width="1000" height="2.5" fill="url(#accent-grad)" class="scan"/>
 
-    <path d="M 0 205 L 220 205 L 250 185 L 620 185 L 650 205 L 1000 205" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
-    <path d="M 670 30 L 740 30 L 765 55 L 960 55" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+    <!-- Animated Circuit Signal Paths & Data Packets -->
+    <g class="circuits-reveal">
+      <path d="M 0 205 L 220 205 L 250 185 L 620 185 L 650 205 L 1000 205" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+      <path d="M 670 30 L 740 30 L 765 55 L 960 55" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
 
-    <circle r="3.2" fill="#0284c7">
-      <animateMotion dur="5s" repeatCount="indefinite" path="M 0 205 L 220 205 L 250 185 L 620 185 L 650 205 L 1000 205"/>
-    </circle>
-    <circle r="2.5" fill="#059669">
-      <animateMotion dur="5s" begin="2.5s" repeatCount="indefinite" path="M 0 205 L 220 205 L 250 185 L 620 185 L 650 205 L 1000 205"/>
-    </circle>
-    <circle r="2.5" fill="#4f46e5">
-      <animateMotion dur="3.6s" repeatCount="indefinite" path="M 670 30 L 740 30 L 765 55 L 960 55"/>
-    </circle>
-
-    <rect x="38" y="29" width="268" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
-    <circle cx="54" cy="44" r="4.5" fill="#10b981" class="pulse-ring"/>
-    <circle cx="54" cy="44" r="4.5" fill="#059669"/>
-    <text x="68" y="48" class="badge-text">ONLINE • BUILDING SYSTEMS</text>
-
-    <text x="38" y="108" class="title">Subham Kumar Mallick</text>
-    <rect x="38" y="119" width="180" height="3.5" rx="2" fill="url(#accent-grad)"/>
-
-    <rect x="38" y="136" width="510" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
-    <text x="52" y="159" font-family="Consolas, monospace" font-size="14" fill="#0284c7" font-weight="bold">❯</text>
-    <text x="70" y="159" class="role-text r1">Full Stack Developer  •  React, Next.js &amp; Express</text>
-    <text x="70" y="159" class="role-text r2">Backend Architect     •  Scalable APIs &amp; Node/Python</text>
-    <text x="70" y="159" class="role-text r3">Open Source Builder   •  Automation &amp; Clean Code</text>
-    <text x="70" y="159" class="role-text r4">Problem Solver        •  C++, Python &amp; System Design</text>
-    <rect x="528" y="147" width="8" height="15" rx="1" fill="#0284c7" class="cursor"/>
-
-    <text x="38" y="226" class="handle">@SK-Mallick  •  Trident Academy of Technology  •  sk-coder-001.netlify.app</text>
-
-    <g class="float-node">
-      <circle cx="830" cy="120" r="76" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="6 6" class="spin-slow"/>
-      <circle cx="830" cy="120" r="56" fill="none" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1.6" stroke-dasharray="28 14 8 14" class="spin-rev"/>
-      <circle cx="830" cy="120" r="36" fill="#ffffff" stroke="url(#accent-grad)" stroke-width="2"/>
-
-      <g class="spin-slow">
-        <circle cx="906" cy="120" r="5" fill="#0284c7"/>
-        <circle cx="754" cy="120" r="4" fill="#4f46e5"/>
-      </g>
-      <g class="spin-rev">
-        <circle cx="830" cy="64" r="4.5" fill="#059669"/>
-      </g>
-
-      <text x="830" y="126" text-anchor="middle" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#0f172a">&lt;SK/&gt;</text>
+      <circle r="3.2" fill="#0284c7">
+        <animateMotion dur="5s" repeatCount="indefinite" path="M 0 205 L 220 205 L 250 185 L 620 185 L 650 205 L 1000 205"/>
+      </circle>
+      <circle r="2.5" fill="#059669">
+        <animateMotion dur="5s" begin="2.5s" repeatCount="indefinite" path="M 0 205 L 220 205 L 250 185 L 620 185 L 650 205 L 1000 205"/>
+      </circle>
+      <circle r="2.5" fill="#4f46e5">
+        <animateMotion dur="3.6s" repeatCount="indefinite" path="M 670 30 L 740 30 L 765 55 L 960 55"/>
+      </circle>
     </g>
 
+    <!-- Live Status Pill (reveals on left after split) -->
+    <g class="left-pill">
+      <rect x="38" y="29" width="268" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <circle cx="54" cy="44" r="4.5" fill="#10b981" class="pulse-ring"/>
+      <circle cx="54" cy="44" r="4.5" fill="#059669"/>
+      <text x="68" y="48" class="badge-text">ONLINE • BUILDING SYSTEMS</text>
+    </g>
+
+    <!-- Main Name (appears centered after logo, then glides to left) -->
+    <g class="title-stage">
+      <text x="38" y="108" class="title">Subham Kumar Mallick</text>
+    </g>
+    <rect x="38" y="119" width="180" height="3.5" rx="2" fill="url(#accent-grad)" class="accent-reveal"/>
+
+    <!-- Animated Terminal Role Switcher (reveals on left after split) -->
+    <g class="left-term">
+      <rect x="38" y="136" width="510" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="52" y="159" font-family="Consolas, monospace" font-size="14" fill="#0284c7" font-weight="bold">❯</text>
+      <text x="70" y="159" class="role-text r1">Full Stack Developer  •  React, Next.js &amp; Express</text>
+      <text x="70" y="159" class="role-text r2">Backend Architect     •  Scalable APIs &amp; Node/Python</text>
+      <text x="70" y="159" class="role-text r3">Open Source Builder   •  Automation &amp; Clean Code</text>
+      <text x="70" y="159" class="role-text r4">Problem Solver        •  C++, Python &amp; System Design</text>
+      <rect x="528" y="147" width="8" height="15" rx="1" fill="#0284c7" class="cursor"/>
+    </g>
+
+    <!-- Footer Handle Line (reveals on left after split) -->
+    <g class="left-handle">
+      <text x="38" y="226" class="handle">@SK-Mallick  •  Trident Academy of Technology  •  sk-coder-001.netlify.app</text>
+    </g>
+
+    <!-- Logo Core (appears first at center -> glides right) + Orbital Rings (appear on right) -->
+    <g class="float-node">
+      <!-- Orbital Rings & Orbiting Nodes (appear once logo arrives on right) -->
+      <g class="rings-reveal">
+        <circle cx="830" cy="120" r="76" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="6 6" class="spin-slow"/>
+        <circle cx="830" cy="120" r="56" fill="none" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1.6" stroke-dasharray="28 14 8 14" class="spin-rev"/>
+        <g class="spin-slow">
+          <circle cx="906" cy="120" r="5" fill="#0284c7"/>
+          <circle cx="754" cy="120" r="4" fill="#4f46e5"/>
+        </g>
+        <g class="spin-rev">
+          <circle cx="830" cy="64" r="4.5" fill="#059669"/>
+        </g>
+      </g>
+
+      <!-- Core Logo Badge -->
+      <g class="logo-stage">
+        <g class="logo-pop">
+          <circle cx="830" cy="120" r="36" fill="#ffffff" stroke="url(#accent-grad)" stroke-width="2"/>
+          <text x="830" y="126" text-anchor="middle" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#0f172a">&lt;SK/&gt;</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Border Frame -->
     <rect x="1" y="1" width="998" height="238" rx="17" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
   </g>
 </svg>
-
