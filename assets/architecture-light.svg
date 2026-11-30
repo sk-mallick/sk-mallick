@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 185" width="1000" height="185" role="img" aria-label="Full Stack Engineering Pipeline">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="1000" height="185" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .hdr {
+      font-family: 'JetBrains Mono', Consolas, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      fill: #475569;
+      letter-spacing: 1.4px;
+    }
+    .node-title {
+      font-family: 'Segoe UI', -apple-system, Roboto, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      fill: #0f172a;
+    }
+    .node-sub {
+      font-family: 'JetBrains Mono', Consolas, monospace;
+      font-size: 11.5px;
+      fill: #475569;
+    }
+    .tag {
+      font-family: 'JetBrains Mono', Consolas, monospace;
+      font-size: 10px;
+      font-weight: 700;
+    }
+    .dash-flow {
+      stroke-dasharray: 6 6;
+      animation: dashMove 1.4s linear infinite;
+    }
+    .dash-flow-rev {
+      stroke-dasharray: 6 6;
+      animation: dashMoveRev 1.4s linear infinite;
+    }
+    @keyframes dashMove {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes dashMoveRev {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 24; }
+    }
+    .glow-box {
+      animation: borderPulse 3.6s ease-in-out infinite;
+    }
+    @keyframes borderPulse {
+      0%, 100% { stroke-opacity: 0.5; }
+      50% { stroke-opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="185" fill="url(#card-bg)"/>
+
+    <text x="28" y="28" class="hdr">ENGINEERING WORKFLOW  //  LIVE SYSTEM PIPELINE</text>
+    <circle cx="964" cy="24" r="4" fill="#059669">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+    <line x1="296" y1="92" x2="378" y2="92" stroke="#0284c7" stroke-width="2" class="dash-flow"/>
+    <line x1="378" y1="112" x2="296" y2="112" stroke="#4f46e5" stroke-width="1.5" stroke-opacity="0.65" class="dash-flow-rev"/>
+    <circle r="3.5" fill="#0284c7">
+      <animateMotion dur="1.8s" repeatCount="indefinite" path="M 296 92 L 378 92"/>
+    </circle>
+    <circle r="3" fill="#4f46e5">
+      <animateMotion dur="2.1s" repeatCount="indefinite" path="M 378 112 L 296 112"/>
+    </circle>
+
+    <line x1="622" y1="92" x2="704" y2="92" stroke="#4f46e5" stroke-width="2" class="dash-flow"/>
+    <line x1="704" y1="112" x2="622" y2="112" stroke="#059669" stroke-width="1.5" stroke-opacity="0.65" class="dash-flow-rev"/>
+    <circle r="3.5" fill="#059669">
+      <animateMotion dur="1.8s" begin="0.4s" repeatCount="indefinite" path="M 622 92 L 704 92"/>
+    </circle>
+    <circle r="3" fill="#0284c7">
+      <animateMotion dur="2.1s" begin="0.4s" repeatCount="indefinite" path="M 704 112 L 622 112"/>
+    </circle>
+
+    <rect x="28" y="46" width="268" height="114" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.4" class="glow-box"/>
+    <rect x="44" y="60" width="76" height="20" rx="10" fill="#e0f2fe"/>
+    <text x="82" y="73.5" text-anchor="middle" class="tag" fill="#0369a1">FRONTEND</text>
+    <text x="44" y="102" class="node-title">Interactive Interfaces</text>
+    <text x="44" y="124" class="node-sub">React • Next.js • SCSS</text>
+    <text x="44" y="143" class="node-sub">Figma → Pixel-Clean UI</text>
+
+    <rect x="378" y="46" width="244" height="114" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="1.6" class="glow-box"/>
+    <rect x="394" y="60" width="114" height="20" rx="10" fill="#e0e7ff"/>
+    <text x="451" y="73.5" text-anchor="middle" class="tag" fill="#4338ca">CORE • BACKEND</text>
+    <text x="394" y="102" class="node-title">APIs &amp; Architecture</text>
+    <text x="394" y="124" class="node-sub">Express • Node • Python</text>
+    <text x="394" y="143" class="node-sub">Scalable Services &amp; Data</text>
+
+    <rect x="704" y="46" width="268" height="114" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.4" class="glow-box"/>
+    <rect x="720" y="60" width="118" height="20" rx="10" fill="#d1fae5"/>
+    <text x="779" y="73.5" text-anchor="middle" class="tag" fill="#047857">SYSTEMS &amp; CI/CD</text>
+    <text x="720" y="102" class="node-title">Performance &amp; Ship</text>
+    <text x="720" y="124" class="node-sub">C++ • Linux • Actions</text>
+    <text x="720" y="143" class="node-sub">Open Source &amp; Automation</text>
+
+    <rect x="1" y="1" width="998" height="183" rx="15" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+</svg>
+
