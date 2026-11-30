@@ -29,18 +29,13 @@
   <img src="https://komarev.com/ghpvc/?username=SK-Mallick&style=for-the-badge&color=0F172A&label=VISITS" alt="Profile Views" />
 </p>
 
-<br/>
-
-<!-- 01. Live Terminal Profile -->
+<!-- 1. Live Terminal Profile -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/headers/terminal-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/headers/terminal-light.svg">
-    <img alt="Live Terminal Profile" src="assets/headers/terminal-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
+    <img alt="1. Live Terminal Profile" src="assets/headers/terminal-dark.svg" width="100%" />
+  </picture><br/>
   <a href="https://github.com/sk-mallick/sk-mallick">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
@@ -50,18 +45,13 @@
   </a>
 </p>
 
-<br/>
-
-<!-- 02. Featured Live Projects (Good Projects Showcase + 8 Clickable Live Cards) -->
+<!-- 2. Featured Live Projects (Good Projects Showcase + 8 Clickable Live Cards) -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/headers/projects-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/headers/projects-light.svg">
-    <img alt="Featured Live Projects" src="assets/headers/projects-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
+    <img alt="2. Featured Live Projects" src="assets/headers/projects-dark.svg" width="100%" />
+  </picture><br/>
   <a href="https://dev.sk-mallick.site/" target="_blank">
     <img alt="Appointment Booking &amp; Mobile Apps Showcase" src="assets/illustrations/appointment-booking.svg" width="28%" valign="middle" />
   </a>
@@ -81,18 +71,13 @@
   <a href="https://sk-mallick.github.io/sunitamakeover/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sunita-makeover-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/sunita-makeover-light.svg"><img alt="Sunita Makeover Academy — Open Live" src="assets/cards/sunita-makeover-dark.svg" width="49.5%" /></picture></a><a href="https://dev.sk-mallick.site/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dev-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/dev-portfolio-light.svg"><img alt="Developer Portfolio — Open Live" src="assets/cards/dev-portfolio-dark.svg" width="49.5%" /></picture></a>
 </p>
 
-<br/>
-
-<!-- 03. Animated System Architecture & Coding Craft -->
+<!-- 3. Animated System Architecture & Coding Craft -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/headers/pipeline-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/headers/pipeline-light.svg">
-    <img alt="How I Engineer Systems" src="assets/headers/pipeline-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
+    <img alt="3. How I Engineer Systems" src="assets/headers/pipeline-dark.svg" width="100%" />
+  </picture><br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/coding-showcase-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/coding-showcase-light.svg">
@@ -109,18 +94,13 @@
   </picture>
 </p>
 
-<br/>
-
-<!-- 04. Tech Stack & Engineering Arsenal -->
+<!-- 4. Tech Stack & Engineering Arsenal -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/headers/stack-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/headers/stack-light.svg">
-    <img alt="Tech Stack &amp; Engineering Arsenal" src="assets/headers/stack-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
+    <img alt="4. Tech Stack &amp; Engineering Arsenal" src="assets/headers/stack-dark.svg" width="100%" />
+  </picture><br/>
   <a href="https://skillicons.dev">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cpy%2Ccpp%2Chtml%2Ccss%2Cscss%2Creact%2Cnextjs%2Cexpress%2Cnodejs%2Cgit%2Cgithubactions%2Cvscode%2Cfigma%2Clinux%2Cwindows&amp;perline=8&amp;theme=dark">
@@ -130,18 +110,13 @@
   </a>
 </p>
 
-<br/>
-
-<!-- 05. About & Automation -->
+<!-- 5. About & Automation -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/headers/about-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/headers/about-light.svg">
-    <img alt="About &amp; Automation" src="assets/headers/about-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
+    <img alt="5. About &amp; Automation" src="assets/headers/about-dark.svg" width="100%" />
+  </picture><br/>
   <a href="https://dev.sk-mallick.site/" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
@@ -151,18 +126,13 @@
   </a>
 </p>
 
-<br/>
-
-<!-- 06. Life Timeline (Auto-Playing Journey 2004 — 2027) -->
+<!-- 6. Life Timeline (Auto-Playing Journey 2004 — 2027) -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/headers/timeline-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/headers/timeline-light.svg">
-    <img alt="Life Timeline 2004 — 2027" src="assets/headers/timeline-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
+    <img alt="6. Life Timeline 2004 — 2027" src="assets/headers/timeline-dark.svg" width="100%" />
+  </picture><br/>
   <a href="https://dev.sk-mallick.site/" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
@@ -171,8 +141,6 @@
     </picture>
   </a>
 </p>
-
-<br/>
 
 <!-- Footer: Larger Coding Boy Illustration (Auto Dark/Light Theme) + Borderless Animated Line Below -->
 <p align="center">
