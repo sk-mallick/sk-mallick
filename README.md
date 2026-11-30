@@ -153,6 +153,27 @@
 
 <br/>
 
+<!-- 06. Life Timeline (Auto-Playing Journey 2004 — 2027) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/headers/timeline-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/headers/timeline-light.svg">
+    <img alt="Life Timeline 2004 — 2027" src="assets/headers/timeline-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://dev.sk-mallick.site/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg">
+      <img alt="Subham Kumar Mallick — Animated Life Timeline (2004 to 2027)" src="assets/timeline-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<br/>
+
 <!-- Footer: Larger Coding Boy Illustration (Auto Dark/Light Theme) + Borderless Animated Line Below -->
 <p align="center">
   <a href="https://dev.sk-mallick.site/" target="_blank">
