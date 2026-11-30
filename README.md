@@ -1,223 +1,146 @@
-<!-- 01. CINEMATIC HERO (Pastel-Glass Graphite Dark / Editorial Cream Light) -->
+<!-- Animated Hero Banner (Auto Dark/Light Theme) -->
 <p align="center">
-  <a href="https://sk-mallick.site/" target="_blank">
+  <a href="https://sk-coder-001.netlify.app" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/hero-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/hero-light.svg">
-      <img alt="Code Master SK — Subham Kumar Mallick, Software Developer | AI & Automation" src="./assets/generated/hero-light.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+      <img alt="Subham Kumar Mallick — Full Stack & Backend Developer" src="assets/hero-dark.svg" width="100%" />
     </picture>
   </a>
 </p>
 
-<!-- 02. DEVELOPER NAVIGATION (Official Platform Brand Colors) -->
+<!-- Social & Quick Action Bar -->
 <p align="center">
-  <a href="https://sk-mallick.site/" target="_blank" aria-label="Website">
-    <img src="https://img.shields.io/badge/Website-181A1E?style=flat-square&logo=googlechrome&logoColor=F9D78C" alt="Website" />
+  <a href="https://sk-coder-001.netlify.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=netlify&logoColor=38BDF8" alt="Portfolio" />
   </a>
-  &nbsp;
-  <a href="https://dev.sk-mallick.site/" target="_blank" aria-label="Portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-181A1E?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Portfolio" />
+  <a href="https://github.com/SK-Mallick" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
   </a>
-  &nbsp;
-  <a href="https://github.com/sk-mallick?tab=repositories" target="_blank" aria-label="GitHub Repositories">
-    <img src="https://img.shields.io/badge/GitHub-181A1E?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub Repositories" />
+  <a href="https://www.linkedin.com/in/subham-kumar-mallick/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
-  &nbsp;
-  <a href="https://in.linkedin.com/in/subham-kumar-mallick" target="_blank" aria-label="LinkedIn">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+  <a href="https://www.instagram.com/_sk._mallick._/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=F472B6" alt="Instagram" />
   </a>
-  &nbsp;
-  <a href="https://www.instagram.com/codemaster_sk/" target="_blank" aria-label="Instagram">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=FFFFFF" alt="Instagram" />
+  <img src="https://komarev.com/ghpvc/?username=SK-Mallick&style=for-the-badge&color=0F172A&label=VISITS" alt="Profile Views" />
+</p>
+
+<!-- Animated Divider -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img alt="" src="assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<!-- Live Auto-Updating Terminal Profile Card (Updated Hourly via GitHub Actions) -->
+<h3 align="center">Live Terminal Profile</h3>
+
+<p align="center">
+  <a href="https://github.com/sk-mallick/sk-mallick">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+      <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
+      <img alt="Subham Kumar Mallick's Live GitHub Profile Card" src="light_mode.svg" width="100%" />
+    </picture>
   </a>
-  &nbsp;
-  <a href="https://sk-mallick.site/contact" target="_blank" aria-label="Contact">
-    <img src="https://img.shields.io/badge/Contact-202329?style=flat-square&logo=maildotru&logoColor=A9C9FF" alt="Contact" />
+</p>
+
+<!-- Animated Divider -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img alt="" src="assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<!-- Animated System Architecture Pipeline -->
+<h3 align="center">How I Engineer Systems</h3>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg">
+    <img alt="Full Stack & Backend Engineering Pipeline" src="assets/architecture-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<!-- Tech Stack & SVG Icons -->
+<h3 align="center">Tech Stack &amp; Engineering Arsenal</h3>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,py,cpp,html,css,scss,react,nextjs,express,nodejs,git,githubactions,vscode,figma,linux,windows&perline=8&theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,py,cpp,html,css,scss,react,nextjs,express,nodejs,git,githubactions,vscode,figma,linux,windows&perline=8&theme=light">
+      <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=js,py,cpp,html,css,scss,react,nextjs,express,nodejs,git,githubactions,vscode,figma,linux,windows&perline=8&theme=dark" />
+    </picture>
   </a>
 </p>
 
 <br/>
 
-<!-- 03. DEVELOPER RESOURCES -->
-### Developer Resources
-
-<p align="center">
-  <a href="https://github.com/sk-mallick/Free-OTP-Gateway" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/resource-otp-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/resource-otp-light.svg">
-      <img alt="Free OTP Gateway — Self-hosted Android SMS and OTP API Gateway" src="./assets/generated/resource-otp-light.svg" width="100%" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://sk-mallick.site/assets/images/DPDP_Act_Rules_Detailed_Guide_CODE_MASTER_SK.pdf" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/resource-dpdp-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/resource-dpdp-light.svg">
-      <img alt="DPDP Act and Rules Detailed Guide PDF" src="./assets/generated/cards/resource-dpdp-light.svg" width="100%" />
-    </picture>
-  </a>
-</p>
-
-<br/>
-
-<!-- 04. SELECTED LIVE PROJECTS (Compact 2-Per-Row Pastel-Glass Cards) -->
-### Selected Live Projects
-
-<p align="center">
-  <a href="https://sk-mallick-englishjibi.page.gd/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-englishjibi-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-englishjibi-light.svg">
-      <img alt="EnglishJibi Student Portal" src="./assets/generated/cards/project-englishjibi-light.svg" width="49%" />
-    </picture>
-  </a>
-  <a href="https://sparkfitness.in/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-sparkfitness-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-sparkfitness-light.svg">
-      <img alt="Spark Fitness" src="./assets/generated/cards/project-sparkfitness-light.svg" width="49%" />
-    </picture>
-  </a>
+<!-- Interactive Collapsible Sections -->
+<details open>
+  <summary><b>⚡ About Me &amp; Engineering Focus</b></summary>
   <br/>
-  <a href="https://rndconstructions.in/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-rnconstructions-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-rnconstructions-light.svg">
-      <img alt="RN Design and Construction" src="./assets/generated/cards/project-rnconstructions-light.svg" width="49%" />
-    </picture>
-  </a>
-  <a href="https://sk-mallick.github.io/codemaster-sk/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-codemaster-studio-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-codemaster-studio-light.svg">
-      <img alt="Code Master SK Studio" src="./assets/generated/cards/project-codemaster-studio-light.svg" width="49%" />
-    </picture>
-  </a>
-</p>
+
+  | Area | Details |
+  | :--- | :--- |
+  | **Role** | Full Stack Developer with a strong **Backend Engineering** focus |
+  | **Education** | Trident Academy of Technology |
+  | **Core Stack** | `JavaScript` • `Python` • `C++` • `React` • `Next.js` • `Express` |
+  | **Workstation** | Windows 11 & Linux • VS Code, Cursor & Figma |
+  | **Interests** | Problem Solving, Backend Architecture, Open Source & Automation |
+  | **Languages** | English, Hindi, Odia |
+
+</details>
 
 <details>
-  <summary><b>More Live Projects (4)</b></summary>
+  <summary><b>🤖 How This Profile Auto-Updates Every Hour</b></summary>
+  <br/>
+
+  This profile runs an automated **GitHub Actions + Python (`today.py`)** pipeline on an hourly cron schedule:
+  1. Queries the **GitHub GraphQL API** for real-time repository, commit, star, follower, and lines-of-code metrics.
+  2. Caches repository commit hashes in `cache/` to keep API usage fast and lightweight.
+  3. Dynamically updates both `dark_mode.svg` and `light_mode.svg` in place and commits the refreshed snapshot automatically.
+
+  > Want to see the original minimal version? Check out [`README.old.md`](README.old.md).
+
+</details>
+
+<details>
+  <summary><b>📊 Interactive GitHub Activity &amp; Streak Analytics</b></summary>
   <br/>
 
   <p align="center">
-    <a href="https://skcoder001.github.io/Purvaansh-Preschool" target="_blank">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-purvaansh-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-purvaansh-light.svg">
-        <img alt="Purvaansh Preschool" src="./assets/generated/cards/project-purvaansh-light.svg" width="49%" />
-      </picture>
-    </a>
-    <a href="https://skcoder001.github.io/acm-draft" target="_blank">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-trident-acm-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-trident-acm-light.svg">
-        <img alt="Trident ACM Chapter" src="./assets/generated/cards/project-trident-acm-light.svg" width="49%" />
-      </picture>
-    </a>
-    <br/>
-    <a href="https://sk-mallick.github.io/sunitamakeover/" target="_blank">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-sunita-makeover-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-sunita-makeover-light.svg">
-        <img alt="Sunita Makeover Academy" src="./assets/generated/cards/project-sunita-makeover-light.svg" width="49%" />
-      </picture>
-    </a>
-    <a href="https://dev.sk-mallick.site/" target="_blank">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/cards/project-dev-portfolio-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/generated/cards/project-dev-portfolio-light.svg">
-        <img alt="Personal Developer Portfolio" src="./assets/generated/cards/project-dev-portfolio-light.svg" width="49%" />
-      </picture>
-    </a>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=SK-Mallick&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=SK-Mallick&theme=default&hide_border=true&background=F8FAFC&ring=0284C7&fire=059669&currStreakLabel=0284C7">
+      <img alt="SK-Mallick GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=SK-Mallick&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8" />
+    </picture>
+  </p>
+
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=SK-Mallick&bg_color=0d1117&color=94a3b8&line=38bdf8&point=34d399&area=true&area_color=38bdf8&hide_border=true">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=SK-Mallick&bg_color=f8fafc&color=334155&line=0284c7&point=059669&area=true&area_color=0284c7&hide_border=true">
+      <img alt="SK-Mallick Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=SK-Mallick&bg_color=0d1117&color=94a3b8&line=38bdf8&point=34d399&area=true&area_color=38bdf8&hide_border=true" width="100%" />
+    </picture>
   </p>
 
 </details>
 
 <br/>
 
-<!-- 05. DEVELOPER CONSOLE -->
-### Developer Console
-
+<!-- Animated Wave Footer -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/terminal-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/generated/terminal-light.svg">
-    <img alt="Subham Kumar Mallick — Developer Console" src="./assets/generated/terminal-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+    <img alt="Designed & Automated by Subham Kumar Mallick" src="assets/footer-dark.svg" width="100%" />
   </picture>
-</p>
-
-<br/>
-
-<!-- 06. ENGINEERING TOOLKIT -->
-### Engineering Toolkit
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/generated/stack-light.svg">
-    <img alt="Engineering Toolkit — Official Technology Stack" src="./assets/generated/stack-light.svg" width="100%" />
-  </picture>
-</p>
-
-<br/>
-
-<!-- 07. ENGINEERING LIFECYCLE -->
-### Engineering Lifecycle
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/workflow-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/generated/workflow-light.svg">
-    <img alt="Engineering Lifecycle: Plan, Design, Develop, Integrate, Test, Deploy" src="./assets/generated/workflow-light.svg" width="100%" />
-  </picture>
-</p>
-
-<br/>
-
-<!-- 08. ENGINEERING ACTIVITY SIGNAL -->
-### Engineering Activity Signal
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/activity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/generated/activity-light.svg">
-    <img alt="Engineering Activity Signal and Source Code Identity" src="./assets/generated/activity-light.svg" width="100%" />
-  </picture>
-</p>
-
-<!-- 09. AUTOMATED TELEMETRY & ARCHIVE -->
-<details>
-  <summary><b>Automated Telemetry &amp; Archive</b></summary>
-  <br/>
-
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg">
-      <img alt="Automated Legacy Terminal Stats" src="./light_mode.svg" width="100%" />
-    </picture>
-  </p>
-
-  <p align="center">
-    <a href="docs/DESIGN_SYSTEM.md">Design System</a> ·
-    <a href="docs/ANIMATION_TIMELINE.md">Animation Timeline</a> ·
-    <a href="README.old.md">Archived Classic README</a>
-  </p>
-
-</details>
-
-<br/>
-
-<!-- 10. ANIMATED WAVE FOOTER -->
-<p align="center">
-  <a href="https://sk-mallick.site/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/footer-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/generated/footer-light.svg">
-      <img alt="Designed and Engineered by Subham Kumar Mallick — CODE MASTER SK" src="./assets/generated/footer-light.svg" width="100%" />
-    </picture>
-  </a>
 </p>

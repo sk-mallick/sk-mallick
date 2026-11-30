@@ -37,11 +37,7 @@ jobs:
         env:
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
           USER_NAME: ${{ secrets.USER_NAME }}
-        run: |
-          python today.py
-          python scripts/generate_activity.py
-          python scripts/generate_terminal.py
-          python scripts/validate_assets.py
+        run: python today.py
       - name: Commit
         run: |-
           git add .
