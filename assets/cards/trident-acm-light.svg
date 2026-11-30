@@ -1,20 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 120" width="490" height="120" role="img" aria-label="Trident ACM Chapter — Open Live">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 108" width="490" height="108" role="img" aria-label="Trident ACM Chapter — Open Live">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="100%" stop-color="#ffffff"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="clip"><rect width="490" height="120" rx="14"/></clipPath>
+    <clipPath id="clip"><rect width="490" height="108" rx="14"/></clipPath>
   </defs>
   <style>
-    .tag { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9.5px; font-weight: 700; fill: #4f46e5; letter-spacing: 0.9px; }
+    .tag { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9.5px; font-weight: 700; fill: #6d28d9; letter-spacing: 0.9px; }
     .title { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 16.5px; font-weight: 700; fill: #0f172a; }
-    .desc { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 12px; fill: #475569; }
-    .dom { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; fill: #64748b; }
+    .desc { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 12px; fill: #334155; }
     .live { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9px; font-weight: 700; fill: #047857; letter-spacing: 0.8px; }
     .bob { animation: bobY 3.8s ease-in-out infinite; }
     @keyframes bobY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
@@ -22,29 +13,40 @@
     @keyframes arrMove { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(2.5px, -2.5px); } }
   </style>
   <g clip-path="url(#clip)">
-    <rect width="490" height="120" fill="url(#bg)"/>
-    <circle cx="42" cy="58" r="68" fill="url(#glow)"/>
-    <rect x="18" y="0" width="96" height="2.5" rx="1.2" fill="#4f46e5"/>
-    <rect x="18" y="34" width="48" height="48" rx="12" fill="#4f46e5" fill-opacity="0.11" stroke="#4f46e5" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Solid Color Card Fill -->
+    <rect width="490" height="108" fill="#ede9fe"/>
+    <rect x="18" y="0" width="96" height="3" rx="1.5" fill="#6d28d9"/>
+
+    <!-- Half-Visible Transparent App Icon Watermark on Right Side -->
+    <g transform="translate(412, 10) rotate(-10) scale(4.8)" fill="none" stroke="#6d28d9" stroke-opacity="0.14" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>
+    </g>
+
+    <!-- Left App Icon Container -->
+    <rect x="18" y="30" width="48" height="48" rx="12" fill="#6d28d9" fill-opacity="0.16" stroke="#6d28d9" stroke-opacity="0.4" stroke-width="1.1"/>
     <g class="bob">
-      <g transform="translate(30, 46)" fill="none" stroke="#4f46e5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(30, 42)" fill="none" stroke="#6d28d9" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
         <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>
       </g>
     </g>
-    <text x="80" y="31" class="tag">COMMUNITY</text>
-    <text x="80" y="56" class="title">Trident ACM Chapter</text>
-    <text x="80" y="77" class="desc">Student tech community, events &amp; hackathons.</text>
-    <text x="80" y="101" class="dom">↗ skcoder001.github.io/acm-draft</text>
-    <rect x="398" y="16" width="54" height="18" rx="9" fill="#d1fae5"/>
+
+    <!-- Project Title & Description (No Link Text) -->
+    <text x="80" y="35" class="tag">COMMUNITY</text>
+    <text x="80" y="60" class="title">Trident ACM Chapter</text>
+    <text x="80" y="83" class="desc">Student tech community, events &amp; hackathons.</text>
+
+    <!-- Live Pill + External Arrow -->
+    <rect x="398" y="16" width="54" height="18" rx="9" fill="#ffffff" fill-opacity="0.9"/>
     <circle cx="409" cy="25" r="3" fill="#047857">
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
     <text x="418" y="28" class="live">LIVE</text>
     <g class="arr">
-      <g transform="translate(460, 18)" fill="none" stroke="#4f46e5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(460, 18)" fill="none" stroke="#6d28d9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <path d="M3 11L11 3M5 3h6v6"/>
       </g>
     </g>
-    <rect x="0.75" y="0.75" width="488.5" height="118.5" rx="13.25" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+
+    <rect x="0.75" y="0.75" width="488.5" height="106.5" rx="13.25" fill="none" stroke="#c4b5fd" stroke-opacity="0.55" stroke-width="1.2"/>
   </g>
 </svg>

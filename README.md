@@ -63,13 +63,13 @@
 
 <p align="center">
   <a href="https://dev.sk-mallick.site/" target="_blank">
-    <img alt="Appointment Booking &amp; Mobile Apps Showcase" src="assets/illustrations/appointment-booking.svg" width="23%" valign="middle" />
+    <img alt="Appointment Booking &amp; Mobile Apps Showcase" src="assets/illustrations/appointment-booking.svg" width="28%" valign="middle" />
   </a>
   <a href="https://dev.sk-mallick.site/" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/projects-showcase-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/projects-showcase-light.svg">
-      <img alt="Production Web Apps &amp; Client Portals" src="assets/projects-showcase-dark.svg" width="73%" valign="middle" />
+      <img alt="Production Web Apps &amp; Client Portals" src="assets/projects-showcase-dark.svg" width="68%" valign="middle" />
     </picture>
   </a>
 </p>
@@ -151,9 +151,9 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/coding-showcase-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/coding-showcase-light.svg">
-    <img alt="Clean Architecture, Fast APIs &amp; Automation" src="assets/coding-showcase-dark.svg" width="71%" valign="middle" />
+    <img alt="Clean Architecture, Fast APIs &amp; Automation" src="assets/coding-showcase-dark.svg" width="59%" valign="middle" />
   </picture>
-  <img alt="Coding Illustration" src="assets/illustrations/coding.svg" width="25%" valign="middle" />
+  <img alt="Coding Illustration" src="assets/illustrations/coding.svg" width="37%" valign="middle" />
 </p>
 
 <p align="center">

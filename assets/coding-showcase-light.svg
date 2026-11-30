@@ -1,45 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 210" width="680" height="210" role="img" aria-label="Clean Code and Backend Engineering Focus">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="Clean Code and Backend Engineering Focus">
   <defs>
-    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="100%" stop-color="#ffffff"/>
-    </linearGradient>
     <linearGradient id="cbar" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#4f46e5"/>
       <stop offset="50%" stop-color="#0284c7"/>
       <stop offset="100%" stop-color="#059669"/>
     </linearGradient>
-    <radialGradient id="corb" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="cgrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#e2e8f0" stroke-width="0.6"/>
-    </pattern>
-    <clipPath id="cclip"><rect width="680" height="210" rx="16"/></clipPath>
+    <clipPath id="cclip"><rect width="560" height="200" rx="16"/></clipPath>
   </defs>
   <style>
     .eyebrow { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #0284c7; letter-spacing: 1.2px; }
-    .h1 { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 22px; font-weight: 800; fill: #0f172a; }
-    .line { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12px; fill: #475569; }
+    .h1 { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 20.5px; font-weight: 800; fill: #0f172a; }
+    .line { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12px; fill: #334155; }
     .kw { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12px; font-weight: 700; fill: #4f46e5; }
     .ok { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12px; font-weight: 700; fill: #059669; }
   </style>
   <g clip-path="url(#cclip)">
-    <rect width="680" height="210" fill="url(#cbg)"/>
-    <rect width="680" height="210" fill="url(#cgrid)" opacity="0.45"/>
-    <circle cx="590" cy="40" r="130" fill="url(#corb)"/>
-    <rect x="0" y="0" width="680" height="3" fill="url(#cbar)"/>
-    <text x="28" y="36" class="eyebrow">CRAFT &amp; CODE  //  BACKEND-FIRST MINDSET</text>
-    <text x="28" y="70" class="h1">Clean Architecture, Fast APIs &amp; Automation</text>
+    <rect width="560" height="200" fill="#eef2ff"/>
+    <rect x="0" y="0" width="560" height="3.5" fill="url(#cbar)"/>
 
-    <text x="28" y="108" class="kw">const</text><text x="72" y="108" class="line"> focus = ["Backend Systems", "REST &amp; GraphQL", "CI/CD"];</text>
-    <text x="28" y="134" class="kw">const</text><text x="72" y="134" class="line"> stack = ["JavaScript", "Python", "C++", "Next.js"];</text>
-    <text x="28" y="160" class="ok">status</text><text x="78" y="160" class="line">=&gt; Shipping reliable software &amp; open-source tools</text>
-    <rect x="444" y="148" width="8" height="14" rx="1" fill="#0284c7">
+    <!-- Half-visible transparent code watermark on right -->
+    <g transform="translate(462, 42) rotate(-8) scale(6.8)" fill="none" stroke="#4f46e5" stroke-opacity="0.12" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>
+    </g>
+
+    <text x="26" y="36" class="eyebrow">CRAFT &amp; CODE  //  BACKEND-FIRST MINDSET</text>
+    <text x="26" y="68" class="h1">Clean Architecture, Fast APIs &amp; Automation</text>
+
+    <text x="26" y="106" class="kw">const</text><text x="70" y="106" class="line"> focus = ["Backend", "APIs", "CI/CD"];</text>
+    <text x="26" y="132" class="kw">const</text><text x="70" y="132" class="line"> stack = ["JS", "Python", "C++", "Next.js"];</text>
+    <text x="26" y="158" class="ok">status</text><text x="76" y="158" class="line">=&gt; Shipping reliable software &amp; tools</text>
+    <rect x="352" y="146" width="8" height="14" rx="1" fill="#0284c7">
       <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
     </rect>
 
-    <rect x="0.75" y="0.75" width="678.5" height="208.5" rx="15.25" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+    <rect x="0.75" y="0.75" width="558.5" height="198.5" rx="15.25" fill="none" stroke="#c7d2fe" stroke-width="1.2"/>
   </g>
 </svg>
