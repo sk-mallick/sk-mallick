@@ -9,9 +9,9 @@
   </a>
 </p>
 
-<!-- Social & Quick Action SVG Pills (Solid Fills, Logos & Uniform Compact Size) -->
+<!-- Social & Quick Action Badges (Uniform Two-Tone Split Style Matching VISITS) -->
 <p align="center">
-  <a href="https://dev.sk-mallick.site/" target="_blank"><img src="assets/badges/portfolio.svg" height="34" alt="Portfolio" valign="middle" /></a><a href="https://sk-mallick.site/" target="_blank"><img src="assets/badges/website.svg" height="34" alt="Website" valign="middle" /></a><a href="https://github.com/SK-Mallick" target="_blank"><img src="assets/badges/github.svg" height="34" alt="GitHub" valign="middle" /></a><a href="https://in.linkedin.com/in/subham-kumar-mallick" target="_blank"><img src="assets/badges/linkedin.svg" height="34" alt="LinkedIn" valign="middle" /></a><a href="https://www.instagram.com/_sk._mallick._/" target="_blank"><img src="assets/badges/instagram.svg" height="34" alt="Instagram" valign="middle" /></a><img src="https://komarev.com/ghpvc/?username=SK-Mallick&amp;style=flat&amp;color=4F46E5&amp;labelColor=312E81&amp;label=VISITS" height="29" alt="Profile Views" valign="middle" />
+  <a href="https://dev.sk-mallick.site/" target="_blank"><img src="assets/badges/portfolio.svg" height="28" alt="Portfolio" valign="middle" /></a><a href="https://sk-mallick.site/" target="_blank"><img src="assets/badges/website.svg" height="28" alt="Website" valign="middle" /></a><a href="https://github.com/SK-Mallick" target="_blank"><img src="assets/badges/github.svg" height="28" alt="GitHub" valign="middle" /></a><a href="https://in.linkedin.com/in/subham-kumar-mallick" target="_blank"><img src="assets/badges/linkedin.svg" height="28" alt="LinkedIn" valign="middle" /></a><a href="https://www.instagram.com/_sk._mallick._/" target="_blank"><img src="assets/badges/instagram.svg" height="28" alt="Instagram" valign="middle" /></a><img src="https://komarev.com/ghpvc/?username=SK-Mallick&amp;style=flat&amp;color=4F46E5&amp;labelColor=4B5563&amp;label=VISITS" height="26" alt="Profile Views" valign="middle" />
 </p>
 
 <!-- 1. Live Terminal Profile -->
