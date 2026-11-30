@@ -4,7 +4,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-      <img alt="Subham Kumar Mallick — Full Stack & Backend Developer" src="assets/hero-dark.svg" width="100%" />
+      <img alt="Subham Kumar Mallick — Full Stack &amp; Backend Developer" src="assets/hero-dark.svg" width="100%" />
     </picture>
   </a>
 </p>
@@ -48,13 +48,26 @@
   </a>
 </p>
 
-<!-- 02. Featured Live Projects (8 Interactive SVG Cards — Tap to Open Live) -->
+<!-- 02. Featured Live Projects (Good Projects Showcase + 8 Clickable Live Cards) -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/headers/projects-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/headers/projects-light.svg">
     <img alt="Featured Live Projects" src="assets/headers/projects-dark.svg" width="100%" />
   </picture>
+</p>
+
+<p align="center">
+  <a href="https://dev.sk-mallick.site/" target="_blank">
+    <img alt="Appointment Booking &amp; Mobile Apps Showcase" src="assets/illustrations/appointment-booking.svg" width="24%" valign="middle" />
+  </a>
+  <a href="https://dev.sk-mallick.site/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects-showcase-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/projects-showcase-light.svg">
+      <img alt="Production Web Apps &amp; Client Portals" src="assets/projects-showcase-dark.svg" width="73%" valign="middle" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -119,13 +132,22 @@
   </a>
 </p>
 
-<!-- 03. Animated System Architecture Pipeline -->
+<!-- 03. Animated System Architecture & Coding Craft -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/headers/pipeline-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/headers/pipeline-light.svg">
     <img alt="How I Engineer Systems" src="assets/headers/pipeline-dark.svg" width="100%" />
   </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/coding-showcase-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/coding-showcase-light.svg">
+    <img alt="Clean Architecture, Fast APIs &amp; Automation" src="assets/coding-showcase-dark.svg" width="71%" valign="middle" />
+  </picture>
+  <img alt="Coding Illustration" src="assets/illustrations/coding.svg" width="26%" valign="middle" />
 </p>
 
 <p align="center">
@@ -174,16 +196,13 @@
   </a>
 </p>
 
-<!-- Animated Divider -->
+<!-- Footer: Coding Boy Illustration + Borderless Animated Line Below -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-    <img alt="" src="assets/divider-dark.svg" width="100%" />
-  </picture>
+  <a href="https://dev.sk-mallick.site/" target="_blank">
+    <img alt="Coding Boy" src="assets/illustrations/coding-boy.svg" width="320" />
+  </a>
 </p>
 
-<!-- Animated Wave Footer -->
 <p align="center">
   <a href="https://dev.sk-mallick.site/" target="_blank">
     <picture>
