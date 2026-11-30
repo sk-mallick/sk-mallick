@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 28" width="128" height="28" role="img" aria-label="WEBSITE">
-  <defs>
-    <linearGradient id="s" x2="0" y2="100%">
-      <stop offset="0" stop-color="#bbb" stop-opacity=".12"/>
-      <stop offset="1" stop-opacity=".12"/>
-    </linearGradient>
-    <clipPath id="r">
-      <rect x="3" y="1" width="122" height="26" rx="4" fill="#fff"/>
-    </clipPath>
-  </defs>
-  <g clip-path="url(#r)">
-    <rect x="3" y="1" width="32" height="26" fill="#4b5563"/>
-    <rect x="35" y="1" width="90" height="26" fill="#059669"/>
-    <rect x="3" y="1" width="122" height="26" fill="url(#s)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 102 20" width="102" height="20" role="img" aria-label="Website">
+  <linearGradient id="b" x2="0" y2="100%">
+    <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <clipPath id="a">
+    <rect x="3" width="96" height="20" rx="3" fill="#fff"/>
+  </clipPath>
+  <g clip-path="url(#a)">
+    <rect x="3" width="24" height="20" fill="#555"/>
+    <rect x="27" width="72" height="20" fill="#059669"/>
+    <rect x="3" width="96" height="20" fill="url(#b)"/>
   </g>
-  <g transform="translate(11.5, 6.5) scale(0.62)" fill="#ffffff">
+  <g transform="translate(8.5, 3.5) scale(0.54)" fill="#fff">
     <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2H4.26zm.81 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.987 7.987 0 0 1 5.07 16zm2.95-8H5.07a7.987 7.987 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.02 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2s.07-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z"/>
   </g>
-  <text x="80.0" y="18.2" text-anchor="middle" font-family="Verdana, Geneva, 'DejaVu Sans', sans-serif" font-size="10.5" font-weight="700" fill="#010101" fill-opacity=".3" letter-spacing="0.5">WEBSITE</text>
-  <text x="80.0" y="17.2" text-anchor="middle" font-family="Verdana, Geneva, 'DejaVu Sans', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" letter-spacing="0.5">WEBSITE</text>
+  <g fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="11">
+    <text x="63.0" y="15" fill="#010101" fill-opacity=".3">Website</text>
+    <text x="63.0" y="14">Website</text>
+  </g>
 </svg>
