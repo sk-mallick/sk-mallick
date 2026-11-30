@@ -1,6 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 108" width="490" height="108" role="img" aria-label="RN Design &amp; Construction — Open Live">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 506 124" width="506" height="124" role="img" aria-label="RN Design &amp; Construction — Open Live">
   <defs>
-    <clipPath id="clip"><rect width="490" height="108" rx="14"/></clipPath>
+    <clipPath id="clip"><rect x="8" y="8" width="490" height="108" rx="14"/></clipPath>
+    <linearGradient id="tileShade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.14"/>
+    </linearGradient>
   </defs>
   <style>
     .tag { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9.5px; font-weight: 700; fill: #4338ca; letter-spacing: 0.9px; }
@@ -8,45 +12,46 @@
     .desc { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 12px; fill: #334155; }
     .live { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9px; font-weight: 700; fill: #047857; letter-spacing: 0.8px; }
     .bob { animation: bobY 3.8s ease-in-out infinite; }
-    @keyframes bobY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+    @keyframes bobY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2px); } }
     .arr { animation: arrMove 2.2s ease-in-out infinite; }
     @keyframes arrMove { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(2.5px, -2.5px); } }
   </style>
   <g clip-path="url(#clip)">
-    <!-- Solid Color Card Fill -->
-    <rect width="490" height="108" fill="#e0e7ff"/>
-    <rect x="18" y="0" width="96" height="3" rx="1.5" fill="#4338ca"/>
+    <!-- Solid Color Card Fill (inset by 8px on all sides for crisp 16px UI/UX gap) -->
+    <rect x="8" y="8" width="490" height="108" fill="#e0e7ff"/>
+    <rect x="26" y="8" width="96" height="3" rx="1.5" fill="#4338ca"/>
 
-    <!-- Half-Visible Transparent App Icon Watermark on Right Side -->
-    <g transform="translate(412, 10) rotate(-10) scale(4.8)" fill="none" stroke="#4338ca" stroke-opacity="0.14" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>
+    <!-- Half-Visible Solid App Icon Watermark on Right Side -->
+    <g transform="translate(420, 18) rotate(-10) scale(4.8)" fill="#4338ca" opacity="0.10">
+      <path d="M3 20h18v2H3v-2zm2-1V6.5L12 2l7 4.5V19h-4.5v-5.5h-5V19H5zm4.5-9.5h2v2h-2v-2zm3 0h2v2h-2v-2z"/>
     </g>
 
-    <!-- Left App Icon Container -->
-    <rect x="18" y="30" width="48" height="48" rx="12" fill="#4338ca" fill-opacity="0.16" stroke="#4338ca" stroke-opacity="0.4" stroke-width="1.1"/>
+    <!-- Solid-Filled Professional App Icon Tile -->
+    <rect x="26" y="38" width="48" height="48" rx="13" fill="#4f46e5"/>
+    <rect x="26" y="38" width="48" height="48" rx="13" fill="url(#tileShade)"/>
     <g class="bob">
-      <g transform="translate(30, 42)" fill="none" stroke="#4338ca" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>
+      <g transform="translate(38, 50)" fill="#ffffff">
+        <path d="M3 20h18v2H3v-2zm2-1V6.5L12 2l7 4.5V19h-4.5v-5.5h-5V19H5zm4.5-9.5h2v2h-2v-2zm3 0h2v2h-2v-2z"/>
       </g>
     </g>
 
-    <!-- Project Title & Description (No Link Text) -->
-    <text x="80" y="35" class="tag">ARCHITECTURE</text>
-    <text x="80" y="60" class="title">RN Design &amp; Construction</text>
-    <text x="80" y="83" class="desc">Architectural services &amp; live project showcase.</text>
+    <!-- Project Title & Description -->
+    <text x="88" y="43" class="tag">ARCHITECTURE</text>
+    <text x="88" y="68" class="title">RN Design &amp; Construction</text>
+    <text x="88" y="91" class="desc">Architectural services &amp; live project showcase.</text>
 
     <!-- Live Pill + External Arrow -->
-    <rect x="398" y="16" width="54" height="18" rx="9" fill="#ffffff" fill-opacity="0.9"/>
-    <circle cx="409" cy="25" r="3" fill="#047857">
+    <rect x="406" y="24" width="54" height="18" rx="9" fill="#ffffff" fill-opacity="0.92"/>
+    <circle cx="417" cy="33" r="3" fill="#047857">
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="418" y="28" class="live">LIVE</text>
+    <text x="426" y="36" class="live">LIVE</text>
     <g class="arr">
-      <g transform="translate(460, 18)" fill="none" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(468, 26)" fill="none" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <path d="M3 11L11 3M5 3h6v6"/>
       </g>
     </g>
 
-    <rect x="0.75" y="0.75" width="488.5" height="106.5" rx="13.25" fill="none" stroke="#a5b4fc" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="8.75" y="8.75" width="488.5" height="106.5" rx="13.25" fill="none" stroke="#a5b4fc" stroke-opacity="0.55" stroke-width="1.2"/>
   </g>
 </svg>

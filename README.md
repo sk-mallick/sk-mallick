@@ -75,65 +75,10 @@
 </p>
 
 <p align="center">
-  <a href="https://sk-mallick-englishjibi.page.gd/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/englishjibi-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/englishjibi-light.svg">
-      <img alt="EnglishJibi Student Portal — Open Live" src="assets/cards/englishjibi-dark.svg" width="48.5%" />
-    </picture>
-  </a>
-  <a href="https://sparkfitness.in/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/sparkfitness-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/sparkfitness-light.svg">
-      <img alt="Spark Fitness — Open Live" src="assets/cards/sparkfitness-dark.svg" width="48.5%" />
-    </picture>
-  </a>
-  <br/>
-  <a href="https://rndconstructions.in/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/rnconstructions-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/rnconstructions-light.svg">
-      <img alt="RN Design &amp; Construction — Open Live" src="assets/cards/rnconstructions-dark.svg" width="48.5%" />
-    </picture>
-  </a>
-  <a href="https://sk-mallick.github.io/codemaster-sk/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/codemaster-studio-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/codemaster-studio-light.svg">
-      <img alt="Code Master SK Studio — Open Live" src="assets/cards/codemaster-studio-dark.svg" width="48.5%" />
-    </picture>
-  </a>
-  <br/>
-  <a href="https://skcoder001.github.io/Purvaansh-Preschool" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/purvaansh-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/purvaansh-light.svg">
-      <img alt="Purvaansh Preschool — Open Live" src="assets/cards/purvaansh-dark.svg" width="48.5%" />
-    </picture>
-  </a>
-  <a href="https://skcoder001.github.io/acm-draft" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/trident-acm-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/trident-acm-light.svg">
-      <img alt="Trident ACM Chapter — Open Live" src="assets/cards/trident-acm-dark.svg" width="48.5%" />
-    </picture>
-  </a>
-  <br/>
-  <a href="https://sk-mallick.github.io/sunitamakeover/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/sunita-makeover-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/sunita-makeover-light.svg">
-      <img alt="Sunita Makeover Academy — Open Live" src="assets/cards/sunita-makeover-dark.svg" width="48.5%" />
-    </picture>
-  </a>
-  <a href="https://dev.sk-mallick.site/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/dev-portfolio-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/dev-portfolio-light.svg">
-      <img alt="Developer Portfolio — Open Live" src="assets/cards/dev-portfolio-dark.svg" width="48.5%" />
-    </picture>
-  </a>
+  <a href="https://sk-mallick-englishjibi.page.gd/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/englishjibi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/englishjibi-light.svg"><img alt="EnglishJibi Student Portal — Open Live" src="assets/cards/englishjibi-dark.svg" width="49.5%" /></picture></a><a href="https://sparkfitness.in/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sparkfitness-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/sparkfitness-light.svg"><img alt="Spark Fitness — Open Live" src="assets/cards/sparkfitness-dark.svg" width="49.5%" /></picture></a><br/>
+  <a href="https://rndconstructions.in/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/rnconstructions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/rnconstructions-light.svg"><img alt="RN Design &amp; Construction — Open Live" src="assets/cards/rnconstructions-dark.svg" width="49.5%" /></picture></a><a href="https://sk-mallick.github.io/codemaster-sk/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/codemaster-studio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/codemaster-studio-light.svg"><img alt="Code Master SK Studio — Open Live" src="assets/cards/codemaster-studio-dark.svg" width="49.5%" /></picture></a><br/>
+  <a href="https://skcoder001.github.io/Purvaansh-Preschool" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/purvaansh-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/purvaansh-light.svg"><img alt="Purvaansh Preschool — Open Live" src="assets/cards/purvaansh-dark.svg" width="49.5%" /></picture></a><a href="https://skcoder001.github.io/acm-draft" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/trident-acm-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/trident-acm-light.svg"><img alt="Trident ACM Chapter — Open Live" src="assets/cards/trident-acm-dark.svg" width="49.5%" /></picture></a><br/>
+  <a href="https://sk-mallick.github.io/sunitamakeover/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sunita-makeover-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/sunita-makeover-light.svg"><img alt="Sunita Makeover Academy — Open Live" src="assets/cards/sunita-makeover-dark.svg" width="49.5%" /></picture></a><a href="https://dev.sk-mallick.site/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dev-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/dev-portfolio-light.svg"><img alt="Developer Portfolio — Open Live" src="assets/cards/dev-portfolio-dark.svg" width="49.5%" /></picture></a>
 </p>
 
 <br/>
