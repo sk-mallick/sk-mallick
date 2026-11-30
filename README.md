@@ -9,24 +9,9 @@
   </a>
 </p>
 
-<!-- Social & Quick Action SVG Badges -->
+<!-- Social & Quick Action SVG Pills (Solid Fills, Logos & Curved Corners) -->
 <p align="center">
-  <a href="https://dev.sk-mallick.site/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
-  </a>
-  <a href="https://sk-mallick.site/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-0F172A?style=for-the-badge&logo=googlechrome&logoColor=34D399" alt="Website" />
-  </a>
-  <a href="https://github.com/SK-Mallick" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
-  </a>
-  <a href="https://in.linkedin.com/in/subham-kumar-mallick" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/_sk._mallick._/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=F472B6" alt="Instagram" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=SK-Mallick&style=for-the-badge&color=0F172A&label=VISITS" alt="Profile Views" />
+  <a href="https://dev.sk-mallick.site/" target="_blank"><img src="assets/badges/portfolio.svg" height="42" alt="Portfolio" valign="middle" /></a><a href="https://sk-mallick.site/" target="_blank"><img src="assets/badges/website.svg" height="42" alt="Website" valign="middle" /></a><a href="https://github.com/SK-Mallick" target="_blank"><img src="assets/badges/github.svg" height="42" alt="GitHub" valign="middle" /></a><a href="https://in.linkedin.com/in/subham-kumar-mallick" target="_blank"><img src="assets/badges/linkedin.svg" height="42" alt="LinkedIn" valign="middle" /></a><a href="https://www.instagram.com/_sk._mallick._/" target="_blank"><img src="assets/badges/instagram.svg" height="42" alt="Instagram" valign="middle" /></a><img src="https://komarev.com/ghpvc/?username=SK-Mallick&amp;style=flat&amp;color=4F46E5&amp;labelColor=312E81&amp;label=VISITS" height="34" alt="Profile Views" valign="middle" />
 </p>
 
 <!-- 1. Live Terminal Profile -->

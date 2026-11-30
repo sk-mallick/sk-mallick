@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 158 44" width="158" height="44" role="img" aria-label="LINKEDIN">
+  <defs>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="2" width="148" height="40" rx="20" fill="#0a66c2"/>
+  <rect x="5" y="2" width="148" height="40" rx="20" fill="url(#shine)"/>
+  <rect x="5.5" y="2.5" width="147" height="39" rx="19.5" fill="none" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(21, 12) scale(0.84)" fill="#ffffff">
+    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+  </g>
+  <text x="91.0" y="26.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="800" fill="#ffffff" letter-spacing="1.1">LINKEDIN</text>
+</svg>
