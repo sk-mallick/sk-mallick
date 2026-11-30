@@ -153,10 +153,14 @@
 
 <br/>
 
-<!-- Footer: Larger Coding Boy Illustration + Borderless Animated Line Below -->
+<!-- Footer: Larger Coding Boy Illustration (Auto Dark/Light Theme) + Borderless Animated Line Below -->
 <p align="center">
   <a href="https://dev.sk-mallick.site/" target="_blank">
-    <img alt="Coding Boy" src="assets/illustrations/coding-boy.svg" width="460" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/illustrations/coding-boy.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/illustrations/coding-boy-light.svg">
+      <img alt="Coding Boy" src="assets/illustrations/coding-boy-light.svg" width="460" />
+    </picture>
   </a>
 </p>
 
