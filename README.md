@@ -9,9 +9,9 @@
   </a>
 </p>
 
-<!-- Social & Quick Action Badges (Exact VISITS Flat Style) -->
+<!-- Social & Quick Action Badges (Exact 86.2x20 VISITS Flat Style) -->
 <p align="center">
-  <a href="https://dev.sk-mallick.site/" target="_blank"><img src="assets/badges/portfolio.svg" height="26" alt="Portfolio" valign="middle" /></a><a href="https://sk-mallick.site/" target="_blank"><img src="assets/badges/website.svg" height="26" alt="Website" valign="middle" /></a><a href="https://github.com/SK-Mallick" target="_blank"><img src="assets/badges/github.svg" height="26" alt="GitHub" valign="middle" /></a><a href="https://in.linkedin.com/in/subham-kumar-mallick" target="_blank"><img src="assets/badges/linkedin.svg" height="26" alt="LinkedIn" valign="middle" /></a><a href="https://www.instagram.com/_sk._mallick._/" target="_blank"><img src="assets/badges/instagram.svg" height="26" alt="Instagram" valign="middle" /></a><img src="https://komarev.com/ghpvc/?username=SK-Mallick&amp;style=flat&amp;color=4F46E5&amp;label=VISITS" height="26" alt="Profile Views" valign="middle" />
+  <a href="https://dev.sk-mallick.site/" target="_blank"><img src="assets/badges/portfolio.svg" height="20" alt="Portfolio" valign="middle" /></a><a href="https://sk-mallick.site/" target="_blank"><img src="assets/badges/website.svg" height="20" alt="Website" valign="middle" /></a><a href="https://github.com/SK-Mallick" target="_blank"><img src="assets/badges/github.svg" height="20" alt="GitHub" valign="middle" /></a><a href="https://in.linkedin.com/in/subham-kumar-mallick" target="_blank"><img src="assets/badges/linkedin.svg" height="20" alt="LinkedIn" valign="middle" /></a><a href="https://www.instagram.com/_sk._mallick._/" target="_blank"><img src="assets/badges/instagram.svg" height="20" alt="Instagram" valign="middle" /></a><img src="https://komarev.com/ghpvc/?username=SK-Mallick&amp;style=flat&amp;color=4F46E5&amp;label=VISITS" height="20" alt="Profile Views" valign="middle" />
 </p>
 
 <!-- 1. Live Terminal Profile -->
