@@ -246,7 +246,7 @@
 
     <!-- Footer Handle Line (reveals on left after split) -->
     <g class="left-handle">
-      <text x="38" y="226" class="handle">@SK-Mallick  •  Trident Academy of Technology  •  sk-coder-001.netlify.app</text>
+      <text x="38" y="226" class="handle">@SK-Mallick  •  Trident Academy of Technology  •  dev.sk-mallick.site</text>
     </g>
 
     <!-- Logo Core (appears first at center -> glides right) + Orbital Rings (appear on right) -->

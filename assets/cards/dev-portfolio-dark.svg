@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 112" width="490" height="112" role="img" aria-label="Developer Portfolio — Open Live">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131b2b"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="490" height="112" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .tag { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9.5px; font-weight: 700; fill: #38bdf8; letter-spacing: 0.9px; }
+    .title { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 16.5px; font-weight: 700; fill: #f8fafc; }
+    .desc { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 12px; fill: #94a3b8; }
+    .live { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9px; font-weight: 700; fill: #34d399; letter-spacing: 0.8px; }
+    .bob { animation: bobY 3.8s ease-in-out infinite; }
+    @keyframes bobY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+    .arr { animation: arrMove 2.2s ease-in-out infinite; }
+    @keyframes arrMove { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(2.5px, -2.5px); } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="490" height="112" fill="url(#bg)"/>
+    <rect x="18" y="0" width="96" height="2.5" rx="1.2" fill="#38bdf8"/>
+    <rect x="18" y="30" width="48" height="48" rx="12" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+    <g class="bob">
+      <g transform="translate(30, 42)" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 3h20v14H2zM8 21h8M12 17v4"/>
+      </g>
+    </g>
+    <text x="80" y="34" class="tag">PORTFOLIO · LIVE</text>
+    <text x="80" y="60" class="title">Developer Portfolio</text>
+    <text x="80" y="83" class="desc">Engineering skills, work &amp; live deployments.</text>
+    <rect x="398" y="18" width="54" height="18" rx="9" fill="#064e3b"/>
+    <circle cx="409" cy="27" r="3" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="418" y="30" class="live">LIVE</text>
+    <g class="arr">
+      <g transform="translate(460, 20)" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 11L11 3M5 3h6v6"/>
+      </g>
+    </g>
+    <rect x="0.75" y="0.75" width="488.5" height="110.5" rx="13.25" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  </g>
+</svg>
