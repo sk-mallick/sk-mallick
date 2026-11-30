@@ -6,7 +6,7 @@
     .eyebrow { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #3ddc84; letter-spacing: 1.2px; }
     .h1 { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 24px; font-weight: 800; fill: #f8fafc; }
     .body { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 13.5px; fill: #cbd5e1; }
-    .chip { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; }
+    .chip { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #ffffff; }
   </style>
   <g clip-path="url(#pclip)">
     <!-- Half-visible transparent Android robot logo watermark on right -->
@@ -22,13 +22,14 @@
     <text x="12" y="106" class="body">EdTech portals, booking &amp; service platforms, fitness brands,</text>
     <text x="12" y="127" class="body">architectural showcases, and developer studios — built end-to-end.</text>
 
-    <rect x="12" y="152" width="142" height="28" rx="14" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
-    <text x="83" y="170" text-anchor="middle" class="chip" fill="#38bdf8">FULL-STACK APPS</text>
+    <!-- Solid-Filled Action Pills -->
+    <rect x="12" y="152" width="142" height="28" rx="14" fill="#0284c7"/>
+    <text x="83" y="170" text-anchor="middle" class="chip">FULL-STACK APPS</text>
 
-    <rect x="166" y="152" width="152" height="28" rx="14" fill="#064e3b" stroke="#3ddc84" stroke-opacity="0.35" stroke-width="1"/>
-    <text x="242" y="170" text-anchor="middle" class="chip" fill="#3ddc84">CLIENT &amp; BOOKING</text>
+    <rect x="166" y="152" width="152" height="28" rx="14" fill="#059669"/>
+    <text x="242" y="170" text-anchor="middle" class="chip">CLIENT &amp; BOOKING</text>
 
-    <rect x="330" y="152" width="152" height="28" rx="14" fill="#312e81" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1"/>
-    <text x="406" y="170" text-anchor="middle" class="chip" fill="#818cf8">TAP CARDS BELOW ↓</text>
+    <rect x="330" y="152" width="152" height="28" rx="14" fill="#4f46e5"/>
+    <text x="406" y="170" text-anchor="middle" class="chip">TAP CARDS BELOW ↓</text>
   </g>
 </svg>

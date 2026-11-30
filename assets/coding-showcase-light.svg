@@ -1,38 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="Clean Code and Backend Engineering Focus">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 205" width="560" height="205" role="img" aria-label="Clean Code and Backend Engineering Focus">
   <defs>
-    <linearGradient id="cbar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4f46e5"/>
-      <stop offset="50%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#059669"/>
-    </linearGradient>
-    <clipPath id="cclip"><rect width="560" height="200" rx="16"/></clipPath>
+    <clipPath id="cclip"><rect width="560" height="205"/></clipPath>
   </defs>
   <style>
     .eyebrow { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #0284c7; letter-spacing: 1.2px; }
-    .h1 { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 20.5px; font-weight: 800; fill: #0f172a; }
-    .line { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12px; fill: #334155; }
-    .kw { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12px; font-weight: 700; fill: #4f46e5; }
-    .ok { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12px; font-weight: 700; fill: #059669; }
+    .h1 { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 22px; font-weight: 800; fill: #0f172a; }
+    .line { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12.5px; fill: #334155; }
+    .kw { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12.5px; font-weight: 700; fill: #4f46e5; }
+    .ok { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12.5px; font-weight: 700; fill: #059669; }
+    .chip { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; fill: #ffffff; }
   </style>
   <g clip-path="url(#cclip)">
-    <rect width="560" height="200" fill="#eef2ff"/>
-    <rect x="0" y="0" width="560" height="3.5" fill="url(#cbar)"/>
-
     <!-- Half-visible transparent code watermark on right -->
-    <g transform="translate(462, 42) rotate(-8) scale(6.8)" fill="none" stroke="#4f46e5" stroke-opacity="0.12" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(460, 32) rotate(-8) scale(7.0)" fill="none" stroke="#4f46e5" stroke-opacity="0.16" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
       <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>
     </g>
 
-    <text x="26" y="36" class="eyebrow">CRAFT &amp; CODE  //  BACKEND-FIRST MINDSET</text>
-    <text x="26" y="68" class="h1">Clean Architecture, Fast APIs &amp; Automation</text>
+    <circle cx="16" cy="28" r="4" fill="#0284c7">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="29" y="32" class="eyebrow">CRAFT &amp; CODE  //  BACKEND-FIRST MINDSET</text>
+    <text x="12" y="66" class="h1">Clean Architecture, Fast APIs &amp; Automation</text>
 
-    <text x="26" y="106" class="kw">const</text><text x="70" y="106" class="line"> focus = ["Backend", "APIs", "CI/CD"];</text>
-    <text x="26" y="132" class="kw">const</text><text x="70" y="132" class="line"> stack = ["JS", "Python", "C++", "Next.js"];</text>
-    <text x="26" y="158" class="ok">status</text><text x="76" y="158" class="line">=&gt; Shipping reliable software &amp; tools</text>
-    <rect x="352" y="146" width="8" height="14" rx="1" fill="#0284c7">
+    <text x="12" y="100" class="kw">const</text><text x="58" y="100" class="line"> focus = ["Backend", "APIs", "CI/CD"];</text>
+    <text x="12" y="124" class="kw">const</text><text x="58" y="124" class="line"> stack = ["JS", "Python", "C++", "Next.js"];</text>
+    <text x="12" y="148" class="ok">status</text><text x="64" y="148" class="line">=&gt; Shipping reliable software &amp; tools</text>
+    <rect x="352" y="136" width="8" height="14" rx="1" fill="#0284c7">
       <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
     </rect>
 
-    <rect x="0.75" y="0.75" width="558.5" height="198.5" rx="15.25" fill="none" stroke="#c7d2fe" stroke-width="1.2"/>
+    <!-- Solid-Filled Focus Pills -->
+    <rect x="12" y="168" width="114" height="26" rx="13" fill="#4f46e5"/>
+    <text x="69" y="185" text-anchor="middle" class="chip">CLEAN CODE</text>
+
+    <rect x="136" y="168" width="118" height="26" rx="13" fill="#0284c7"/>
+    <text x="195" y="185" text-anchor="middle" class="chip">FAST APIS</text>
+
+    <rect x="264" y="168" width="122" height="26" rx="13" fill="#059669"/>
+    <text x="325" y="185" text-anchor="middle" class="chip">AUTOMATION</text>
   </g>
 </svg>
