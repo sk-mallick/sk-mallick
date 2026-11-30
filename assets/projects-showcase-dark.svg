@@ -2,13 +2,20 @@
   <defs>
     <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#131b2b"/>
+      <stop offset="100%" stop-color="#111927"/>
     </linearGradient>
     <linearGradient id="pbar" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8"/>
       <stop offset="50%" stop-color="#818cf8"/>
       <stop offset="100%" stop-color="#34d399"/>
     </linearGradient>
+    <radialGradient id="porb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pgrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.6"/>
+    </pattern>
     <clipPath id="pclip"><rect width="680" height="210" rx="16"/></clipPath>
   </defs>
   <style>
@@ -19,6 +26,8 @@
   </style>
   <g clip-path="url(#pclip)">
     <rect width="680" height="210" fill="url(#pbg)"/>
+    <rect width="680" height="210" fill="url(#pgrid)" opacity="0.45"/>
+    <circle cx="590" cy="40" r="130" fill="url(#porb)"/>
     <rect x="0" y="0" width="680" height="3" fill="url(#pbar)"/>
     <circle cx="32" cy="34" r="4" fill="#34d399">
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
@@ -28,15 +37,15 @@
     <text x="28" y="102" class="body">From EdTech portals, booking &amp; service platforms, and fitness brands</text>
     <text x="28" y="122" class="body">to architectural showcases and developer studios — built end-to-end.</text>
 
-    <rect x="28" y="146" width="142" height="28" rx="14" fill="#0c4a6e"/>
-    <text x="99" y="164" text-anchor="middle" class="chip" fill="#38bdf8">FULL-STACK APPS</text>
+    <rect x="28" y="148" width="142" height="28" rx="14" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="99" y="166" text-anchor="middle" class="chip" fill="#38bdf8">FULL-STACK APPS</text>
 
-    <rect x="182" y="146" width="152" height="28" rx="14" fill="#064e3b"/>
-    <text x="258" y="164" text-anchor="middle" class="chip" fill="#34d399">CLIENT &amp; BOOKING</text>
+    <rect x="182" y="148" width="152" height="28" rx="14" fill="#064e3b" stroke="#34d399" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="258" y="166" text-anchor="middle" class="chip" fill="#34d399">CLIENT &amp; BOOKING</text>
 
-    <rect x="346" y="146" width="152" height="28" rx="14" fill="#312e81"/>
-    <text x="422" y="164" text-anchor="middle" class="chip" fill="#818cf8">TAP CARDS BELOW ↓</text>
+    <rect x="346" y="148" width="152" height="28" rx="14" fill="#312e81" stroke="#818cf8" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="422" y="166" text-anchor="middle" class="chip" fill="#818cf8">TAP CARDS BELOW ↓</text>
 
-    <rect x="0.75" y="0.75" width="678.5" height="208.5" rx="15.25" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="0.75" y="0.75" width="678.5" height="208.5" rx="15.25" fill="none" stroke="#212d40" stroke-width="1.2"/>
   </g>
 </svg>

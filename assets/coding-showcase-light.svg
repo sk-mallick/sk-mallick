@@ -9,6 +9,13 @@
       <stop offset="50%" stop-color="#0284c7"/>
       <stop offset="100%" stop-color="#059669"/>
     </linearGradient>
+    <radialGradient id="corb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cgrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#e2e8f0" stroke-width="0.6"/>
+    </pattern>
     <clipPath id="cclip"><rect width="680" height="210" rx="16"/></clipPath>
   </defs>
   <style>
@@ -20,14 +27,16 @@
   </style>
   <g clip-path="url(#cclip)">
     <rect width="680" height="210" fill="url(#cbg)"/>
+    <rect width="680" height="210" fill="url(#cgrid)" opacity="0.45"/>
+    <circle cx="590" cy="40" r="130" fill="url(#corb)"/>
     <rect x="0" y="0" width="680" height="3" fill="url(#cbar)"/>
     <text x="28" y="36" class="eyebrow">CRAFT &amp; CODE  //  BACKEND-FIRST MINDSET</text>
     <text x="28" y="70" class="h1">Clean Architecture, Fast APIs &amp; Automation</text>
 
-    <text x="28" y="106" class="kw">const</text><text x="72" y="106" class="line"> focus = ["Backend Systems", "REST &amp; GraphQL", "CI/CD"];</text>
-    <text x="28" y="132" class="kw">const</text><text x="72" y="132" class="line"> stack = ["JavaScript", "Python", "C++", "Next.js"];</text>
-    <text x="28" y="158" class="ok">status</text><text x="78" y="158" class="line">=&gt; Shipping reliable software &amp; open-source tools</text>
-    <rect x="444" y="146" width="8" height="14" rx="1" fill="#0284c7">
+    <text x="28" y="108" class="kw">const</text><text x="72" y="108" class="line"> focus = ["Backend Systems", "REST &amp; GraphQL", "CI/CD"];</text>
+    <text x="28" y="134" class="kw">const</text><text x="72" y="134" class="line"> stack = ["JavaScript", "Python", "C++", "Next.js"];</text>
+    <text x="28" y="160" class="ok">status</text><text x="78" y="160" class="line">=&gt; Shipping reliable software &amp; open-source tools</text>
+    <rect x="444" y="148" width="8" height="14" rx="1" fill="#0284c7">
       <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
     </rect>
 

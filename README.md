@@ -29,6 +29,8 @@
   <img src="https://komarev.com/ghpvc/?username=SK-Mallick&style=for-the-badge&color=0F172A&label=VISITS" alt="Profile Views" />
 </p>
 
+<br/>
+
 <!-- 01. Live Terminal Profile -->
 <p align="center">
   <picture>
@@ -48,6 +50,8 @@
   </a>
 </p>
 
+<br/>
+
 <!-- 02. Featured Live Projects (Good Projects Showcase + 8 Clickable Live Cards) -->
 <p align="center">
   <picture>
@@ -59,7 +63,7 @@
 
 <p align="center">
   <a href="https://dev.sk-mallick.site/" target="_blank">
-    <img alt="Appointment Booking &amp; Mobile Apps Showcase" src="assets/illustrations/appointment-booking.svg" width="24%" valign="middle" />
+    <img alt="Appointment Booking &amp; Mobile Apps Showcase" src="assets/illustrations/appointment-booking.svg" width="23%" valign="middle" />
   </a>
   <a href="https://dev.sk-mallick.site/" target="_blank">
     <picture>
@@ -75,14 +79,14 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/englishjibi-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/englishjibi-light.svg">
-      <img alt="EnglishJibi Student Portal — Open Live" src="assets/cards/englishjibi-dark.svg" width="49%" />
+      <img alt="EnglishJibi Student Portal — Open Live" src="assets/cards/englishjibi-dark.svg" width="48.5%" />
     </picture>
   </a>
   <a href="https://sparkfitness.in/" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/sparkfitness-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/sparkfitness-light.svg">
-      <img alt="Spark Fitness — Open Live" src="assets/cards/sparkfitness-dark.svg" width="49%" />
+      <img alt="Spark Fitness — Open Live" src="assets/cards/sparkfitness-dark.svg" width="48.5%" />
     </picture>
   </a>
   <br/>
@@ -90,14 +94,14 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/rnconstructions-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/rnconstructions-light.svg">
-      <img alt="RN Design &amp; Construction — Open Live" src="assets/cards/rnconstructions-dark.svg" width="49%" />
+      <img alt="RN Design &amp; Construction — Open Live" src="assets/cards/rnconstructions-dark.svg" width="48.5%" />
     </picture>
   </a>
   <a href="https://sk-mallick.github.io/codemaster-sk/" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/codemaster-studio-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/codemaster-studio-light.svg">
-      <img alt="Code Master SK Studio — Open Live" src="assets/cards/codemaster-studio-dark.svg" width="49%" />
+      <img alt="Code Master SK Studio — Open Live" src="assets/cards/codemaster-studio-dark.svg" width="48.5%" />
     </picture>
   </a>
   <br/>
@@ -105,14 +109,14 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/purvaansh-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/purvaansh-light.svg">
-      <img alt="Purvaansh Preschool — Open Live" src="assets/cards/purvaansh-dark.svg" width="49%" />
+      <img alt="Purvaansh Preschool — Open Live" src="assets/cards/purvaansh-dark.svg" width="48.5%" />
     </picture>
   </a>
   <a href="https://skcoder001.github.io/acm-draft" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/trident-acm-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/trident-acm-light.svg">
-      <img alt="Trident ACM Chapter — Open Live" src="assets/cards/trident-acm-dark.svg" width="49%" />
+      <img alt="Trident ACM Chapter — Open Live" src="assets/cards/trident-acm-dark.svg" width="48.5%" />
     </picture>
   </a>
   <br/>
@@ -120,17 +124,19 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/sunita-makeover-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/sunita-makeover-light.svg">
-      <img alt="Sunita Makeover Academy — Open Live" src="assets/cards/sunita-makeover-dark.svg" width="49%" />
+      <img alt="Sunita Makeover Academy — Open Live" src="assets/cards/sunita-makeover-dark.svg" width="48.5%" />
     </picture>
   </a>
   <a href="https://dev.sk-mallick.site/" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/dev-portfolio-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/dev-portfolio-light.svg">
-      <img alt="Developer Portfolio — Open Live" src="assets/cards/dev-portfolio-dark.svg" width="49%" />
+      <img alt="Developer Portfolio — Open Live" src="assets/cards/dev-portfolio-dark.svg" width="48.5%" />
     </picture>
   </a>
 </p>
+
+<br/>
 
 <!-- 03. Animated System Architecture & Coding Craft -->
 <p align="center">
@@ -147,7 +153,7 @@
     <source media="(prefers-color-scheme: light)" srcset="assets/coding-showcase-light.svg">
     <img alt="Clean Architecture, Fast APIs &amp; Automation" src="assets/coding-showcase-dark.svg" width="71%" valign="middle" />
   </picture>
-  <img alt="Coding Illustration" src="assets/illustrations/coding.svg" width="26%" valign="middle" />
+  <img alt="Coding Illustration" src="assets/illustrations/coding.svg" width="25%" valign="middle" />
 </p>
 
 <p align="center">
@@ -157,6 +163,8 @@
     <img alt="Full Stack &amp; Backend Engineering Pipeline" src="assets/architecture-dark.svg" width="100%" />
   </picture>
 </p>
+
+<br/>
 
 <!-- 04. Tech Stack & Engineering Arsenal -->
 <p align="center">
@@ -177,6 +185,8 @@
   </a>
 </p>
 
+<br/>
+
 <!-- 05. About & Automation -->
 <p align="center">
   <picture>
@@ -196,10 +206,12 @@
   </a>
 </p>
 
-<!-- Footer: Coding Boy Illustration + Borderless Animated Line Below -->
+<br/>
+
+<!-- Footer: Larger Coding Boy Illustration + Borderless Animated Line Below -->
 <p align="center">
   <a href="https://dev.sk-mallick.site/" target="_blank">
-    <img alt="Coding Boy" src="assets/illustrations/coding-boy.svg" width="320" />
+    <img alt="Coding Boy" src="assets/illustrations/coding-boy.svg" width="460" />
   </a>
 </p>
 
